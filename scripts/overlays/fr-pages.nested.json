@@ -1,0 +1,822 @@
+{
+  "meta": {
+    "products": {
+      "title": "Produits",
+      "description": "Vue d’ensemble de l’orientation produit d’Aether Technologies — Nova AI OS, Aether Intelligence, Work, Cloud, Security et technologies pour développeurs. Libellés d’état honnêtes partout."
+    },
+    "ai": {
+      "description": "Aether Intelligence est conçu pour aider les personnes à comprendre l’information, créer du contenu, organiser le travail et réaliser des actions dans un environnement informatique connecté."
+    },
+    "newsroom": {
+      "description": "Actualités et mises à jour d’Aether Technologies. Les articles placeholders sont clairement indiqués jusqu’à la publication d’annonces officielles."
+    },
+    "support": {
+      "description": "Ressources d’assistance pour Aether Technologies. Les systèmes d’aide sont en cours de développement — les liens et conseils indiquent honnêtement leur disponibilité."
+    },
+    "aiPage": {
+      "description": "Orientation d’Aether Intelligence — comprendre, créer, organiser et agir selon des principes d’IA responsable. Capacités de plateforme prévues, pas un produit livré."
+    },
+    "cloud": {
+      "description": "Orientation d’Aether Cloud — calcul, stockage, base de données, cloud IA et sauvegarde dans la vision de la plateforme Aether. Proposé, non disponible de façon générale."
+    },
+    "work": {
+      "description": "Orientation d’Aether Work — concepts de suite de productivité pour Write, Sheets, Present, Mail, Teams et Projects. Prévu, pas un produit livré."
+    },
+    "education": {
+      "description": "Orientation des solutions éducatives pour Aether Technologies. Le contenu s’étoffera à mesure que les programmes et partenariats seront définis."
+    },
+    "partners": {
+      "description": "Orientation du programme partenaires pour Aether Technologies. Aucun logo ni revendication de partenaire n’est publié tant que les relations ne sont pas réelles et validées."
+    },
+    "industries": {
+      "description": "Orientation des solutions sectorielles pour Aether Technologies. Le contenu vertical s’étoffera à mesure que l’organisation se développe."
+    },
+    "accessibility": {
+      "description": "Engagements et orientation en accessibilité pour les produits Aether Technologies et ce site. Le contenu s’étoffera à mesure que les pratiques mûrissent."
+    },
+    "sustainability": {
+      "description": "Orientation en matière de durabilité pour Aether Technologies — responsabilité environnementale et opérationnelle à mesure que l’organisation grandit."
+    },
+    "responsibleAi": {
+      "title": "IA responsable",
+      "description": "Principes d’IA responsable guidant la recherche et l’orientation produit d’Aether Technologies — évaluation, provenance, autorisations et réversibilité."
+    },
+    "leadership": {
+      "description": "Les informations sur la direction d’Aether Technologies seront publiées ici lorsque les profils seront prêts à être partagés publiquement."
+    },
+    "systemStatus": {
+      "description": "État des services pour les produits Aether Technologies. Une page d’état publique est prévue — aucun flux d’incidents en direct n’est encore connecté."
+    },
+    "investors": {
+      "description": "Relations investisseurs pour Aether Technologies. Les informations financières ne sont pas publiées tant qu’elles ne sont pas réelles et autorisées à la divulgation."
+    },
+    "cookiePolicy": {
+      "description": "Comment Aether Technologies utilise des technologies essentielles et optionnelles sur ce site."
+    },
+    "securityReporting": {
+      "description": "Comment signaler de manière responsable des problèmes de sécurité liés aux propriétés d’Aether Technologies."
+    }
+  },
+  "about": {
+    "definition": {
+      "title": "Ce qu’est Aether",
+      "body": "Aether Technologies est une entreprise qui construit les fondations de plateformes informatiques intelligentes. Nous concevons des systèmes où l’IA est une infrastructure — partagée, gouvernée et inspectable — plutôt qu’une fonctionnalité greffée à des applications déconnectées."
+    },
+    "mission": {
+      "body": "Construire des systèmes intelligents qui aident les personnes à transformer l’intention en travail durable et éditable — avec clarté, provenance et contrôle compréhensibles et réversibles."
+    },
+    "vision": {
+      "body": "Un environnement informatique où l’intelligence, le contexte, la création, l’automatisation et l’exécution sûre d’actions sont des services de plateforme — disponibles de façon cohérente sur le bureau et dans les applications, sans renoncer à la propriété ni à la confiance."
+    },
+    "whatWeBuild": {
+      "title": "Ce que nous construisons",
+      "body": "Notre travail couvre un concept d’OS phare, des services d’intelligence, des orientations productivité et cloud, une posture de sécurité et des surfaces développeur — chacune étiquetée honnêtement comme concept, en développement, prévue ou proposée.",
+      "items": {
+        "nova": {
+          "body": "Un concept d’OS indépendant natif de l’IA — l’ancre de notre vision de l’intelligence de plateforme."
+        },
+        "intelligence": {
+          "body": "Modèles, assistants, agents et API partagés, conçus pour hériter du contexte et des autorisations de la plateforme."
+        },
+        "work": {
+          "body": "Applications de productivité qui partagent des objets vivants et la provenance plutôt que des fichiers cloisonnés."
+        },
+        "cloud": {
+          "body": "Services de calcul, stockage et cloud IA avec escalade visible et frontières de politique."
+        },
+        "security": {
+          "body": "Orientation identité, terminal et renseignement sur les menaces, alignée sur des autorisations hors du modèle."
+        },
+        "developers": {
+          "title": "Technologies pour développeurs",
+          "body": "SDK, runtime, outils et distribution conçus pour que le travail tiers hérite de la confiance de la plateforme."
+        }
+      }
+    },
+    "principles": {
+      "body": "Ces contraintes s’appliquent à la conception produit, à la recherche et à notre façon de communiquer.",
+      "items": {
+        "clarity": {
+          "title": "La clarté plutôt que le battage",
+          "body": "Nous décrivons l’intention et les limites sans laisser entendre un produit livré, une certification ou une base clients que nous n’avons pas."
+        },
+        "systems": {
+          "title": "Pensée systémique",
+          "body": "Shell, runtime, fabric d’intelligence, modèle de sécurité et applications forment une seule plateforme — pas une collection de démos."
+        },
+        "trust": {
+          "title": "La confiance comme exigence",
+          "body": "Autorisations, provenance, défauts locaux d’abord et réversibilité sont des contraintes de conception, pas des adjectifs marketing."
+        },
+        "ownership": {
+          "title": "Propriété de l’utilisateur",
+          "body": "Artefacts éditables, formats exportables et historique inspectable appartiennent à la personne qui réalise le travail."
+        }
+      }
+    },
+    "story": {
+      "title": "Motivation fondatrice",
+      "body": "Aether est né d’une frustration concrète : les outils modernes sont puissants individuellement, mais l’intelligence, le contexte et l’action restent fragmentés entre applications, comptes et assistants opaques. Nous avons commencé à concevoir Nova AI OS comme une réponse disciplinée — une plateforme où l’intention peut devenir un travail éditable avec plans, sources, autorisations et annulation. Nous en sommes aux débuts. Nous publions l’orientation et l’architecture honnêtement plutôt qu’un mythe fondateur ou un calendrier que nous ne pourrions pas assumer."
+    },
+    "leadership": {
+      "body": "Les informations sur la direction seront présentées à mesure que l’organisation se développe."
+    },
+    "culture": {
+      "title": "Culture",
+      "body": "Nous valorisons une écriture précise, une évaluation mesurable et la patience de conditionner les livraisons à la confiance — pas au spectacle. Nous préférons de petites étapes inspectables aux grandes affirmations."
+    },
+    "research": {
+      "body": "Aether Labs explore la planification d’intention, les contrats d’outils, la provenance, le routage et la sécurité des agents comme des problèmes d’ingénierie — pas comme un théâtre de démos.",
+      "cta": "La recherche chez Aether"
+    },
+    "trust": {
+      "title": "Confiance et responsabilité",
+      "body": "La posture de sécurité et de confidentialité est conçue en parallèle des fonctionnalités d’intelligence. Les modèles proposent ; la politique, les autorisations et la confirmation humaine décident des actions à conséquence.",
+      "cta": "Vue d’ensemble de la sécurité"
+    },
+    "careersSection": {
+      "body": "Nous ferons croître des équipes en systèmes, sécurité, design, recherche et produit. Les postes seront publiés lorsqu’ils seront réels — pas inventés pour ce site."
+    },
+    "brand": {
+      "title": "Marque",
+      "body": "Aether Technologies et Nova AI OS sont des identités distinctes partageant une même posture de confiance. Les marques sur ce site sont des actifs raster provisoires jusqu’à la publication de guidelines vectorielles de production."
+    },
+    "partners": {
+      "body": "Un programme de partenariat formel sera introduit à mesure que l’organisation se développe. Nous ne listons pas de partenaires, certifications ou logos clients qui ne sont pas réels et validés."
+    },
+    "contactSection": {
+      "body": "Partenariats, intérêt développeur, questions entreprise, presse et futurs postes — contactez-nous via le formulaire de contact."
+    }
+  },
+  "nova": {
+    "hero": {
+      "tagline": "Intelligent. Adaptatif. Illimité."
+    }
+  },
+  "technology": {
+    "layers": {
+      "items": {
+        "hal": {
+          "title": "Nova HAL et pilotes"
+        },
+        "fabric": {
+          "title": "Intelligence Fabric"
+        },
+        "shell": {
+          "title": "Nova Shell"
+        }
+      }
+    },
+    "intelligence": {
+      "title": "Intelligence Fabric",
+      "components": {
+        "intent": {
+          "title": "Moteur d’intention"
+        },
+        "router": {
+          "title": "Routeur de modèles"
+        },
+        "broker": {
+          "title": "Action Broker"
+        },
+        "provenance": {
+          "title": "Registre de provenance"
+        }
+      }
+    }
+  },
+  "security": {
+    "model": {
+      "items": {
+        "broker": {
+          "title": "Action Broker"
+        }
+      }
+    },
+    "reporting": {
+      "body": "Un canal formel de signalement des vulnérabilités sera publié lorsque les services Aether dépasseront le stade du concept. D’ici là, contactez-nous via le formulaire de contact du site pour toute demande liée à la sécurité. N’incluez pas de payloads d’exploit ni de données de production sensibles dans les premiers messages.",
+      "status": "Canal prévu"
+    }
+  },
+  "developers": {
+    "components": {
+      "items": {
+        "ui": {
+          "title": "NovaUI"
+        },
+        "runtime": {
+          "title": "Nova Runtime"
+        },
+        "connectors": {
+          "title": "Connector SDK"
+        }
+      }
+    },
+    "documentation": {
+      "title": "Documentation",
+      "body": "La documentation développeur sera livrée avec un aperçu — références API, guides d’intégration et guidelines de design publiés lorsque les surfaces seront réelles."
+    },
+    "apiReference": {
+      "title": "Référence API",
+      "body": "Références API typées pour le SDK, le runtime et les services de plateforme — proposées, non publiées."
+    },
+    "design": {
+      "title": "Guidelines de design",
+      "body": "Orientation NovaUI — toolkit déclaratif avec thèmes clair/sombre, RTL, clavier, tactile/stylet et sémantique d’accessibilité."
+    },
+    "publishing": {
+      "title": "Publication d’applications",
+      "body": "Paquets signés, canaux progressifs, divulgation des capacités et catalogues d’organisation — distribution gouvernée, pas de sideloading ouvert par défaut."
+    },
+    "community": {
+      "title": "Communauté",
+      "body": "Les programmes communautaires développeurs seront lancés avec un aperçu. Nous ne simulons pas de forums ni de comptes d’utilisateurs ici."
+    },
+    "marketplace": {
+      "title": "Marketplace",
+      "body": "Orientation marketplace pour extensions, connecteurs et modèles — alignée sur les autorisations et la revue de la plateforme."
+    },
+    "code": {
+      "body": "Orientation de développement intégré pour Nova — éditeur, runtime et contexte de plateforme dans un environnement gouverné."
+    },
+    "apis": {
+      "title": "API",
+      "body": "API de plateforme pour documents, objets vivants, contexte, commandes, notifications et outils d’automatisation."
+    },
+    "form": {
+      "title": "Intérêt développeur",
+      "note": "L’envoi nécessite un backend configuré. D’ici là, la validation s’exécute localement et nous affichons un état honnête de non-connexion plutôt qu’un faux succès.",
+      "fields": {
+        "name": "Nom",
+        "email": "E-mail",
+        "expertise": "Domaine d’expertise",
+        "companyOrProject": "Entreprise ou projet",
+        "interest": "Intérêt développeur",
+        "consentPrefix": "J’accepte d’être contacté au sujet des programmes développeurs et j’ai lu la",
+        "privacyLink": "notice de confidentialité",
+        "consentSuffix": "."
+      },
+      "submit": "Enregistrer mon intérêt",
+      "backendDisconnected": "Le backend d’intérêt développeur n’est pas encore connecté. Votre envoi a été validé mais non enregistré.",
+      "success": "Intérêt enregistré. Nous répondrons lorsque le service sera connecté et pourvu."
+    }
+  },
+  "research": {
+    "themes": {
+      "items": {
+        "fabric": {
+          "title": "Intelligence Fabric",
+          "body": "Intention, planification, routage de modèles, vérification et provenance comme services de plateforme partagés.",
+          "direction": "Orientation de recherche · Plateforme centrale"
+        },
+        "action": {
+          "title": "Action gouvernée",
+          "body": "Contrats d’outils, patterns Action Broker, échelles d’autorisation et rollback pour l’automatisation à conséquence.",
+          "direction": "Orientation de recherche · Confiance et sécurité"
+        },
+        "semantic": {
+          "title": "Surfaces de travail sémantiques",
+          "body": "Projets, objets vivants et contexte inter-applications sans écrasement silencieux des artefacts publiés.",
+          "direction": "Orientation de recherche · Architecture de l’information"
+        }
+      }
+    },
+    "labs": {
+      "body": "Aether Labs est notre pôle de recherche et de prototypage — là où les idées de blueprint rencontrent des bancs d’évaluation, des modèles de menaces et des benchmarks de flux avant de devenir des revendications produit.",
+      "status": "Orientation de recherche active"
+    },
+    "responsibleAi": {
+      "title": "IA responsable",
+      "body": "Transparence, supervision humaine, bancs d’évaluation et action autorisée — des thèmes de recherche qui encadrent la façon dont l’intelligence est livrée, pas seulement démontrée."
+    },
+    "futureComputing": {
+      "title": "Informatique du futur",
+      "body": "Systèmes adaptatifs, surfaces de travail sémantiques et automatisation gouvernée explorés comme problèmes d’ingénierie aux résultats mesurables."
+    },
+    "securityResearch": {
+      "title": "Recherche en sécurité",
+      "body": "Modèles de menaces, échelles d’autorisation et recherche d’intégrité de plateforme alignés sur des autorisations hors du modèle."
+    },
+    "accessibility": {
+      "body": "Design inclusif, compatibilité avec les technologies d’assistance et pratiques d’évaluation comme exigences de recherche et de produit."
+    },
+    "sustainability": {
+      "body": "Routage de calcul efficace, charges sensibles aux ressources et mise à l’échelle responsable à mesure que les plateformes grandissent."
+    },
+    "publications": {
+      "title": "Publications",
+      "body": "Les productions de recherche seront publiées lorsqu’elles seront réelles et validées — pas inventées pour ce site."
+    }
+  },
+  "applications": {
+    "categories": {
+      "communication": "Communication"
+    }
+  },
+  "workflows": {
+    "labels": {
+      "confirmations": "Confirmations",
+      "sources": "Sources"
+    }
+  },
+  "careers": {
+    "openings": {
+      "status": "Aucune offre publique listée",
+      "networkLabel": "Réseau de talents"
+    },
+    "status": {
+      "open": "Postes ouverts",
+      "planned": "Domaines de recrutement prévus",
+      "network": "Réseau de talents"
+    },
+    "form": {
+      "title": "Rejoindre le réseau de talents",
+      "note": "Aucun backend n’est encore connecté. Ce formulaire valide les saisies localement et n’enregistre pas les envois tant qu’un service n’est pas configuré.",
+      "fields": {
+        "name": "Nom",
+        "email": "E-mail",
+        "discipline": "Discipline principale",
+        "location": "Lieu (facultatif)",
+        "link": "URL de portfolio ou de profil (facultatif)",
+        "message": "Ce que vous aimeriez construire avec nous",
+        "consentPrefix": "J’accepte d’être contacté au sujet de futurs postes et j’ai lu la",
+        "privacyLink": "notice de confidentialité",
+        "consentSuffix": "."
+      },
+      "submit": "Rejoindre le réseau de talents",
+      "backendDisconnected": "Le backend du réseau de talents n’est pas encore connecté. Votre envoi a été validé mais non enregistré.",
+      "success": "Envoi reçu. Nous répondrons lorsque les systèmes de recrutement seront connectés."
+    }
+  },
+  "contact": {
+    "form": {
+      "fields": {
+        "message": "Message",
+        "consentPrefix": "J’accepte d’être contacté au sujet de cette demande et j’ai lu la",
+        "privacyLink": "notice de confidentialité",
+        "consentSuffix": "."
+      }
+    }
+  },
+  "legal": {
+    "terms": {
+      "sections": {
+        "trademarks": {
+          "title": "Guidelines de marques",
+          "body": "Aether Technologies, AETHER, Nova AI OS et les marques associées sont des marques destinées d’Aether Technologies. N’utilisez pas ces marques d’une manière qui suggère une affiliation, une approbation ou un parrainage sans autorisation écrite. Des guidelines formelles de marques seront publiées à mesure que le programme de marque se développe."
+        },
+        "acceptableUse": {
+          "title": "Utilisation acceptable",
+          "body": "Vous ne devez pas utiliser ce site pour tenter un accès non autorisé, distribuer des logiciels malveillants, aspirer le contenu à une échelle perturbatrice, ou usurper votre identité lors d’un contact avec Aether. Une politique d’utilisation acceptable plus complète sera publiée au lancement des services."
+        }
+      }
+    }
+  },
+  "errors": {
+    "server": {
+      "code": "500",
+      "title": "Une erreur s’est produite",
+      "body": "Une erreur inattendue s’est produite lors du chargement de cette page. Vous pouvez réessayer ou revenir à l’accueil.",
+      "retry": "Réessayer",
+      "home": "Retour à l’accueil"
+    }
+  },
+  "forms": {
+    "newsletter": {
+      "fields": {
+        "consentSuffix": "."
+      },
+      "submit": "S’abonner",
+      "success": "Abonnement reçu. Nous confirmerons lorsque le service sera connecté."
+    }
+  },
+  "products": {
+    "hero": {
+      "eyebrow": "Produits",
+      "title": "Une orientation de plateforme. De nombreuses surfaces.",
+      "subtitle": "Aether Technologies construit une pile intégrée — ancrée par Nova AI OS et étendue par l’intelligence, le travail, le cloud, la sécurité et les technologies pour développeurs. Les libellés d’état sont honnêtes : rien ici ne revendique une disponibilité générale.",
+      "status": "Vision produit · Stades de développement mixtes"
+    },
+    "hierarchy": {
+      "title": "Hiérarchie produit",
+      "body": "Nova est le concept de plateforme phare. Aether Intelligence, Work, Cloud et Security décrivent des couches prévues qui partagent contexte et frontières de confiance. Les technologies pour développeurs étendent le fabric aux partenaires."
+    },
+    "families": {
+      "nova": {
+        "body": "Concept d’OS indépendant natif de l’IA — de l’intention à des artefacts éditables, avec plans, sources, autorisations et annulation.",
+        "status": "En développement · Aperçu de plateforme",
+        "cta": "Explorer Nova"
+      },
+      "intelligence": {
+        "body": "Assistants, agents, modèles et API comme services de plateforme partagés — pas des fonctions de chat isolées par application.",
+        "status": "Prévu"
+      },
+      "work": {
+        "body": "Orientation de suite de productivité — Write, Sheets, Present, Mail, Teams et Projects sur des objets vivants partagés.",
+        "status": "Prévu",
+        "items": {
+          "write": "Write",
+          "sheets": "Sheets",
+          "present": "Present",
+          "mail": "Mail",
+          "teams": "Teams",
+          "projects": "Projects"
+        }
+      },
+      "cloud": {
+        "body": "Calcul, stockage, base de données, cloud IA et sauvegarde avec politique et escalade visibles.",
+        "status": "Proposé",
+        "items": {
+          "compute": "Compute",
+          "storage": "Storage",
+          "database": "Database",
+          "aiCloud": "AI Cloud",
+          "backup": "Backup"
+        }
+      },
+      "security": {
+        "body": "Defender, identité, terminal, coffre et renseignement sur les menaces, alignés sur des autorisations hors du modèle.",
+        "status": "Proposé"
+      },
+      "developers": {
+        "title": "Technologies pour développeurs",
+        "body": "Nova SDK, Aether Code, API, documentation et orientation marketplace pour des extensions gouvernées.",
+        "status": "Aperçu développeur prévu"
+      }
+    },
+    "honesty": {
+      "title": "Comment lire ce catalogue",
+      "body": "Les noms et regroupements décrivent l’orientation produit de notre blueprint. Ce ne sont pas des SKU, des engagements de livraison ni des tarifs. Lorsqu’une surface devient réelle, sa page le dira explicitement."
+    }
+  },
+  "novaPage": {
+    "definition": {
+      "title": "Définition en une phrase",
+      "body": "Un système d’exploitation indépendant natif de l’IA qui transforme l’intention de l’utilisateur en artefacts éditables et en actions sûrement gouvernées, dans un écosystème unifié d’applications et de contexte."
+    },
+    "promise": {
+      "title": "Promesse produit",
+      "body": "D’une demande claire à un résultat éditable — avec plan, sources, autorisations, historique et annulation."
+    },
+    "thesis": {
+      "title": "Ce que c’est — et ce que ce n’est pas",
+      "body": "Nova AI OS n’est pas une peau Windows, une distribution Linux avec un chatbot greffé, ni un amas d’applications génératives. L’intelligence, le contexte, la création, l’automatisation, la provenance et l’exécution sûre d’actions sont des services de plateforme.",
+      "notClaimed": "Cette page ne revendique pas une version publique, un OS terminé, une sécurité certifiée, une tarification finale ni des dates de livraison garanties."
+    },
+    "pillars": {
+      "title": "Piliers proposés",
+      "items": {
+        "desktop": {
+          "title": "Bureau premium apaisé",
+          "body": "Un shell lisible conçu pour les longues sessions de travail — pas un spectacle gaming."
+        },
+        "semantic": {
+          "title": "Couche de projet sémantique",
+          "body": "Projets, relations et sens au-dessus — et non à la place — des fichiers et chemins réels."
+        },
+        "suite": {
+          "title": "Suite d’applications intégrée",
+          "body": "Outils spécialisés qui partagent contexte, objets vivants et provenance."
+        },
+        "broker": {
+          "title": "Courtier d’exécution sécurisé",
+          "body": "Les actions à conséquence passent par des outils typés avec aperçu et moindre privilège."
+        },
+        "routing": {
+          "title": "Routage local et cloud",
+          "body": "Sur l’appareil par défaut pour le travail sensible ; escalade cloud divulguée et liée à la politique."
+        },
+        "ecosystem": {
+          "title": "Parcours développeur",
+          "body": "SDK, Store et services pour le calcul et la collaboration — pas pour verrouiller vos fichiers."
+        }
+      }
+    },
+    "cta": {
+      "title": "Aller plus loin"
+    },
+    "intro": {
+      "title": "Une intelligence intégrée à travers le système",
+      "body": "Nova est conçu comme un environnement d’exploitation où l’intelligence est intégrée à travers le système plutôt qu’isolée dans une seule application."
+    },
+    "desktop": {
+      "title": "Une expérience de bureau calme et capable",
+      "body": "La vision du bureau Nova privilégie la clarté, des espaces de travail adaptatifs et des flux assistés — présentés ici comme des interfaces conceptuelles en conception active."
+    },
+    "ai": {
+      "title": "Nova AI",
+      "body": "L’assistance système vise à comprendre le contexte, proposer des plans et coordonner des actions approuvées tout en maintenant l’utilisateur informé et aux commandes."
+    },
+    "productivity": {
+      "title": "Productivité sans fragmentation",
+      "body": "Documents, données, présentations, messagerie et projets sont conçus pour partager le contexte afin qu’un objectif puisse devenir un ensemble de résultats connectés."
+    },
+    "multitasking": {
+      "title": "Multitâche et fenêtres",
+      "body": "Gestion des fenêtres, changement d’espace de travail et dispositions d’ancrage font partie de l’expérience shell prévue — calme, précise et conviviale au clavier."
+    },
+    "personalization": {
+      "title": "Personnalisation avec des contrôles clairs",
+      "body": "Thèmes, mises en page et organisation adaptative sont prévus avec des préférences transparentes — pas de profilage comportemental caché."
+    },
+    "security": {
+      "title": "Sécurité et confidentialité dès la conception",
+      "body": "Identité, autorisations, options d’IA locale et cloud, et actions réversibles sont des objectifs de conception fondamentaux — pas des pensées après coup."
+    },
+    "store": {
+      "title": "Applications et Nova Store",
+      "body": "Un futur catalogue d’applications et un parcours de publication sont prévus pour les développeurs et les organisations. Les calendriers de disponibilité ne sont pas garantis."
+    },
+    "developers": {
+      "title": "Conçu pour les développeurs",
+      "body": "SDK, API, guidelines de design et flux de publication sont au stade de concept précoce dans la plateforme développeur Aether."
+    },
+    "enterprise": {
+      "title": "Orientation entreprise",
+      "body": "Identité gérée, contrôles de politique, déploiement et auditabilité font partie de l’architecture entreprise prévue — décrits comme une orientation, pas une suite livrée."
+    },
+    "hardware": {
+      "title": "Compatibilité matérielle",
+      "body": "Les cibles de compatibilité seront publiées à mesure que la plateforme mûrit. Aucun produit matériel spécifique n’est revendiqué aujourd’hui."
+    },
+    "requirements": {
+      "title": "Exigences techniques",
+      "body": "Les exigences système seront définies en parallèle des jalons de plateforme. Les supports actuels sont conceptuels."
+    },
+    "roadmap": {
+      "title": "État de développement",
+      "body": "Nova AI OS est en développement. Les feuilles de route sont illustratives et conditionnées à la qualité — pas des engagements de livraison."
+    },
+    "waitlist": {
+      "title": "Intérêt pour l’aperçu",
+      "body": "Inscrivez votre intérêt pour les aperçus précoces de la plateforme. Les envois nécessitent un backend configuré avant de pouvoir être transmis."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": {
+        "q1": {
+          "question": "Nova AI OS est-il disponible aujourd’hui ?",
+          "answer": "Non. Nova AI OS est une plateforme phare en développement et n’est pas disponible de façon générale."
+        },
+        "q2": {
+          "question": "Nova est-il la même chose qu’Aether ?",
+          "answer": "Non. Aether Technologies est la société mère. Nova AI OS est sa plateforme produit phare."
+        },
+        "q3": {
+          "question": "Les fonctionnalités montrées dans les images conceptuelles seront-elles livrées sans changement ?",
+          "answer": "Les interfaces conceptuelles illustrent une orientation. Les fonctionnalités peuvent évoluer à mesure que la recherche et l’ingénierie progressent."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Explorer la vision Nova",
+      "body": "Découvrez comment Nova s’inscrit dans l’écosystème plus large d’Aether Technologies.",
+      "primary": "Retour à Aether",
+      "secondary": "Aperçu développeur"
+    }
+  },
+  "aiPage": {
+    "hero": {
+      "title": "L’intelligence comme infrastructure de plateforme.",
+      "subtitle": "Assistants, agents, modèles et API conçus pour comprendre le contexte, créer des artefacts, organiser le travail et agir via des outils gouvernés — pas un privilège ambiant.",
+      "status": "Prévu · Non disponible de façon générale"
+    },
+    "capabilities": {
+      "title": "Quatre capacités",
+      "body": "Aether Intelligence regroupe des services prévus autour de la façon dont les personnes travaillent réellement — avec des contrôles professionnels préservés à chaque étape.",
+      "items": {
+        "understand": {
+          "title": "Comprendre",
+          "body": "Interpréter l’intention, faire remonter le contexte pertinent, citer les sources et exposer les hypothèses avant de traiter le travail comme terminé."
+        },
+        "create": {
+          "title": "Créer",
+          "body": "Rédiger documents, visuels, vues de données et automatisations comme artefacts éditables — jamais des blobs opaques."
+        },
+        "organize": {
+          "title": "Organiser",
+          "body": "Relier projets, personnes, fichiers et décisions dans des graphes sensibles aux autorisations que vous pouvez inspecter et ajuster."
+        },
+        "act": {
+          "title": "Agir",
+          "body": "Exécuter les étapes à conséquence via des outils typés, des aperçus, des confirmations et un rollback — les autorisations vivent hors du modèle."
+        }
+      }
+    },
+    "surfaces": {
+      "title": "Surfaces prévues",
+      "body": "Assistant, agents, Aether AI Studio, catalogue de modèles et API IA sont des libellés d’orientation — pas des noms de produits en rayon.",
+      "items": {
+        "assistant": "Assistant IA",
+        "agents": "Agents IA",
+        "models": "Modèles IA",
+        "apis": "API IA"
+      }
+    },
+    "responsible": {
+      "title": "IA responsable",
+      "body": "Nous traitons l’évaluation, la provenance, les frontières d’autorisation et la réversibilité comme des critères de succès égaux à la qualité de génération. Le contenu personnel n’est pas utilisé pour entraîner des modèles partagés par défaut. La mémoire durable exige une portée explicite et des contrôles de suppression. L’automatisation à conséquence reste derrière une confirmation significative pour l’humain."
+    },
+    "cta": {
+      "primary": "Vue d’ensemble de Nova AI OS",
+      "secondary": "Sécurité et confiance"
+    }
+  },
+  "newsroom": {
+    "hero": {
+      "title": "Actualités d’Aether",
+      "subtitle": "Les annonces officielles, notes de recherche et mises à jour de jalons apparaîtront ici. D’ici là, les entrées placeholders sont clairement indiquées."
+    },
+    "notice": {
+      "title": "État de publication",
+      "body": "La salle de presse est en construction. Les articles ci-dessous sont des placeholders — pas des communiqués historiques."
+    },
+    "articles": {
+      "1": {
+        "date": "Placeholder · 2026",
+        "title": "Vue d’ensemble de l’orientation produit d’Aether Technologies",
+        "excerpt": "Une annonce prévue résumant Nova AI OS et la hiérarchie produit plus large d’Aether — en attente de revue éditoriale et juridique.",
+        "status": "Placeholder"
+      },
+      "2": {
+        "date": "Prévu · À définir",
+        "title": "Thèmes de recherche d’Aether Labs",
+        "excerpt": "Une note prévue sur Intelligence Fabric, l’action gouvernée et les surfaces de travail sémantiques — lorsque les résultats seront prêts à être partagés.",
+        "status": "Prévu"
+      },
+      "3": {
+        "date": "Prévu · À définir",
+        "title": "Principes de l’aperçu développeur",
+        "excerpt": "Un article prévu décrivant l’orientation SDK, les contrats d’outils et les portes du programme partenaires — pas un avis de disponibilité d’aperçu.",
+        "status": "Prévu"
+      }
+    },
+    "press": {
+      "title": "Presse et actifs",
+      "body": "Pour les demandes presse et les actifs de marque, utilisez le formulaire de contact avec le type de demande Presse.",
+      "cta": "Demande presse"
+    }
+  },
+  "support": {
+    "hero": {
+      "title": "Aide pour les produits Aether",
+      "subtitle": "Les systèmes d’assistance sont en cours de développement. Les liens ci-dessous décrivent des destinations prévues — beaucoup ne sont pas encore en ligne.",
+      "status": "Centre d’assistance · En développement"
+    },
+    "notice": {
+      "title": "Disponibilité honnête",
+      "body": "Nous ne simulons pas de files de tickets ni de téléchargements fonctionnels. Lorsque les services d’assistance seront connectés, cette page reflétera l’état et les horaires réels."
+    },
+    "groups": {
+      "itemStatus": "En développement",
+      "help": {
+        "title": "Aide",
+        "items": {
+          "aether": "Assistance Aether",
+          "nova": "Assistance Nova",
+          "account": "Aide au compte",
+          "troubleshooting": "Dépannage"
+        }
+      },
+      "resources": {
+        "title": "Ressources",
+        "items": {
+          "downloads": "Téléchargements",
+          "installation": "Installation",
+          "requirements": "Configuration requise",
+          "status": "État des services"
+        }
+      },
+      "trust": {
+        "title": "Confiance et communauté",
+        "items": {
+          "security": "Centre de sécurité",
+          "community": "Communauté",
+          "contact": "Contacter l’assistance"
+        }
+      }
+    },
+    "cta": {
+      "contact": "Contacter l’assistance",
+      "security": "Centre de sécurité"
+    }
+  },
+  "stubs": {
+    "shared": {
+      "nextTitle": "Pages associées",
+      "nextBody": "Ces liens pointent vers des zones existantes du site pendant la construction de cette page."
+    },
+    "cloud": {
+      "body": "Aether Cloud fait partie de l’orientation plus large de la plateforme Aether — calcul, stockage, base de données, cloud IA et sauvegarde avec politique et escalade visibles. Cette page s’étoffera à mesure que les services cloud seront définis ; rien ici ne revendique une disponibilité générale.",
+      "status": "Proposé",
+      "cta": {
+        "products": "Cloud dans Produits"
+      }
+    },
+    "work": {
+      "body": "Aether Work décrit la couche de productivité prévue de l’écosystème Aether — Write, Sheets, Present, Mail, Teams et Projects sur des objets vivants partagés. Le contenu de cette page grandira à mesure que la suite prendra forme.",
+      "status": "Prévu",
+      "cta": {
+        "products": "Work dans Produits"
+      }
+    },
+    "education": {
+      "body": "L’éducation est un public que nous entendons servir via des outils informatiques accessibles et sécurisés. Cette page documentera programmes, ressources et partenariats lorsqu’ils seront établis — pas avant.",
+      "status": "Prévu",
+      "cta": {
+        "products": "Solutions pour l’éducation",
+        "contact": "Nous contacter"
+      }
+    },
+    "partners": {
+      "body": "Les relations partenaires seront décrites ici lorsqu’elles seront réelles et autorisées à la publication. Nous n’affichons pas de logos, comptes ou approbations de partenaires qui ne sont pas factuels.",
+      "status": "Prévu",
+      "cta": {
+        "contact": "Demande de partenariat",
+        "developers": "Plateforme développeur"
+      }
+    },
+    "industries": {
+      "body": "Les solutions sectorielles seront documentées sur cette page à mesure qu’Aether Technologies définira des offres verticales. D’ici là, explorez l’orientation produit générale et les concepts entreprise.",
+      "status": "Prévu",
+      "cta": {
+        "products": "Vue d’ensemble des produits",
+        "enterprise": "Orientation entreprise"
+      }
+    },
+    "accessibility": {
+      "body": "L’accessibilité est un engagement de design et d’ingénierie à travers l’écosystème Aether — de ce site aux futures surfaces produit. Cette page publiera normes, pratiques de test et canaux de retour à mesure qu’ils mûriront.",
+      "status": "Prévu",
+      "cta": {
+        "about": "À propos d’Aether"
+      }
+    },
+    "sustainability": {
+      "body": "La durabilité couvre la façon dont Aether Technologies approche la responsabilité environnementale, une infrastructure efficace et une conception produit durable. Un reporting détaillé apparaîtra ici lorsque l’organisation sera prête à le publier.",
+      "status": "Prévu",
+      "cta": {
+        "about": "À propos d’Aether"
+      }
+    },
+    "responsibleAi": {
+      "title": "IA responsable",
+      "body": "Les principes d’IA responsable guident l’approche d’Aether Technologies en matière d’évaluation, de provenance, de frontières d’autorisation et de réversibilité dans les services d’intelligence. Cette page dédiée développera les thèmes de recherche et les engagements produit.",
+      "status": "En développement",
+      "cta": {
+        "research": "Principes de recherche"
+      }
+    },
+    "leadership": {
+      "body": "Les profils de direction et la structure organisationnelle seront publiés lorsqu’ils seront prêts. Nous n’inventons pas de biographies exécutives, de membres du conseil ni de relations consultatives.",
+      "status": "À venir plus tard",
+      "cta": {
+        "about": "À propos d’Aether"
+      }
+    },
+    "systemStatus": {
+      "body": "Une page d’état système publique est prévue pour les services Aether. Aucun flux d’incidents en direct ni tableau de disponibilité n’est encore connecté — consultez le centre d’assistance pour les indications actuelles.",
+      "status": "Prévu",
+      "cta": {
+        "support": "Centre d’assistance",
+        "status": "État des services dans Assistance"
+      }
+    },
+    "investors": {
+      "body": "Le contenu des relations investisseurs — y compris rapports financiers, documents de gouvernance et supports d’événements — sera publié ici lorsque cela sera approprié et autorisé à la divulgation. Nous ne publions pas de chiffres de financement ni de noms d’investisseurs de façon prématurée.",
+      "status": "À venir plus tard",
+      "cta": {
+        "about": "À propos d’Aether"
+      }
+    }
+  },
+  "cookiePolicyPage": {
+    "hero": {
+      "eyebrow": "Mentions légales",
+      "subtitle": "Cette politique explique les technologies essentielles et optionnelles utilisées sur le site Aether Technologies. Il s’agit d’un brouillon évolutif en attente de revue juridique."
+    },
+    "updated": "Dernière mise à jour : 22 juillet 2026",
+    "sections": {
+      "essential": {
+        "title": "Technologies essentielles",
+        "body": "Les technologies essentielles prennent en charge la sécurité, la navigation, la langue, le thème et l’état de consentement. Elles sont nécessaires au fonctionnement prévu du site."
+      },
+      "optional": {
+        "title": "Technologies optionnelles",
+        "body": "Les technologies d’analytics, de personnalisation et de marketing restent désactivées jusqu’à votre consentement. Fermer la bannière de préférences sans accepter les catégories optionnelles conserve le comportement essentiel uniquement."
+      },
+      "manage": {
+        "title": "Gérer les préférences",
+        "body": "Vous pouvez rouvrir les préférences de cookies depuis le pied de page du site à tout moment. Effacer les données du site dans votre navigateur supprime le consentement stocké localement."
+      }
+    }
+  },
+  "securityReportingPage": {
+    "hero": {
+      "eyebrow": "Confiance",
+      "subtitle": "Si vous pensez avoir trouvé un problème de sécurité affectant les propriétés numériques d’Aether Technologies, nous souhaitons en être informés. Un programme formel de divulgation des vulnérabilités est prévu."
+    },
+    "status": "Programme en préparation",
+    "body": "Jusqu’à la publication d’un canal de signalement dédié, utilisez le formulaire de contact et sélectionnez un type de demande lié à la sécurité. N’incluez pas de détails d’exploit sensibles dans les canaux publics.",
+    "cta": "Contacter la sécurité"
+  }
+}

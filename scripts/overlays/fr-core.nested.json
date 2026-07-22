@@ -1,0 +1,511 @@
+{
+  "nav": {
+    "solutions": "Solutions",
+    "innovation": "Innovation",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "megaMenu": "Parcourir {section}",
+    "descriptions": {
+      "planned": "Prévu"
+    },
+    "productsMenu": {
+      "novaPlatform": "Plateforme Nova",
+      "novaAi": "Nova AI",
+      "novaStore": "Nova Store",
+      "novaSync": "Nova Sync",
+      "novaEnterprise": "Nova Enterprise",
+      "aiAssistant": "Assistant IA",
+      "aiAgents": "Agents IA",
+      "aiModels": "Modèles IA",
+      "aiApis": "API IA",
+      "write": "Write",
+      "sheets": "Sheets",
+      "present": "Present",
+      "mail": "Mail",
+      "teams": "Teams",
+      "projects": "Projects",
+      "compute": "Calcul",
+      "storage": "Stockage",
+      "database": "Base de données",
+      "aiCloud": "AI Cloud",
+      "backup": "Sauvegarde",
+      "defender": "Defender",
+      "identity": "Identité",
+      "endpoint": "Poste de travail",
+      "vault": "Vault",
+      "threatIntel": "Renseignement sur les menaces",
+      "developerTechnologies": "Technologies pour développeurs",
+      "apis": "API",
+      "documentation": "Documentation",
+      "marketplace": "Marketplace"
+    },
+    "solutionsMenu": {
+      "audiences": "Publics",
+      "individuals": "Particuliers",
+      "smallBusiness": "Petites entreprises",
+      "government": "Secteur public",
+      "capabilities": "Capacités",
+      "aiTransformation": "Transformation par l’IA",
+      "modernWork": "Travail moderne",
+      "secureComputing": "Informatique sécurisée",
+      "cloudInfrastructure": "Infrastructure cloud",
+      "appDevelopment": "Développement d’applications",
+      "deviceManagement": "Gestion des appareils",
+      "dataAnalytics": "Données et analytique"
+    },
+    "innovationMenu": {
+      "researchAreas": "Domaines de recherche",
+      "labs": "Labs",
+      "responsibleAi": "IA responsable",
+      "futureComputing": "Informatique du futur",
+      "securityResearch": "Recherche en sécurité",
+      "publications": "Publications"
+    },
+    "developersMenu": {
+      "platform": "Plateforme",
+      "developerCenter": "Centre développeurs",
+      "documentation": "Documentation",
+      "apiReference": "Référence API",
+      "designGuidelines": "Directives de conception",
+      "resources": "Ressources",
+      "codeSamples": "Exemples de code",
+      "tools": "Outils",
+      "appPublishing": "Publication d’applications",
+      "community": "Communauté",
+      "developerProgram": "Programme développeurs"
+    },
+    "companyMenu": {
+      "about": "À propos",
+      "aboutUs": "À propos",
+      "story": "Histoire",
+      "brand": "Marque",
+      "connect": "Nous contacter"
+    },
+    "supportMenu": {
+      "help": "Aide",
+      "aetherSupport": "Assistance Aether",
+      "novaSupport": "Assistance Nova",
+      "downloads": "Téléchargements",
+      "installation": "Installation",
+      "systemRequirements": "Configuration requise",
+      "troubleshooting": "Dépannage",
+      "accountHelp": "Aide au compte",
+      "more": "Plus",
+      "securityCenter": "Centre de sécurité",
+      "serviceStatus": "État des services",
+      "contactSupport": "Contacter l’assistance",
+      "community": "Communauté"
+    }
+  },
+  "footer": {
+    "products": "Produits",
+    "company": "Entreprise",
+    "resources": "Ressources",
+    "trust": "Confiance",
+    "legal": "Mentions légales",
+    "legalContact": "Contact juridique",
+    "navigationLabel": "Navigation du pied de page",
+    "tagline": "Construire des systèmes intelligents pour la prochaine ère de l’informatique.",
+    "supporting": "L’entreprise derrière Nova AI OS.",
+    "productStatus": "Nova AI OS est une plateforme conceptuelle en cours de développement. Rien sur ce site ne prétend à un produit généralement disponible, à une certification ou à une base clients.",
+    "copyright": "© 2026 Aether Technologies. Tous droits réservés.",
+    "statusLabel": "Plateforme conceptuelle",
+    "languageNote": "La langue et le thème peuvent être modifiés depuis l’en-tête du site. Langue actuelle : {language}.",
+    "trademarks": "Directives relatives aux marques",
+    "acceptableUse": "Utilisation acceptable"
+  },
+  "search": {
+    "title": "Recherche",
+    "inputLabel": "Rechercher sur le site",
+    "placeholder": "Rechercher produits, documentation, recherche, assistance…",
+    "hint": "Index de prévisualisation structuré — la recherche complète n’est pas encore connectée.",
+    "close": "Fermer la recherche",
+    "noResults": "Aucune correspondance dans l’index de prévisualisation.",
+    "footerNote": "Cet overlay utilise un index provisoire. Les pages marquées en développement peuvent afficher un espace réservé jusqu’à la publication du contenu.",
+    "categories": {
+      "products": "Produits",
+      "docs": "Documentation",
+      "company": "Entreprise"
+    },
+    "items": {
+      "productCatalog": "Catalogue produits",
+      "documentation": "Documentation développeur",
+      "apiReference": "Référence API",
+      "designGuidelines": "Directives de conception",
+      "codeSamples": "Exemples de code",
+      "pressReleases": "Communiqués de presse",
+      "mediaAssets": "Ressources médias",
+      "responsibleAi": "IA responsable",
+      "publications": "Publications",
+      "supportHome": "Accueil assistance",
+      "downloads": "Téléchargements",
+      "troubleshooting": "Dépannage",
+      "serviceStatus": "État des services",
+      "about": "À propos d’Aether"
+    }
+  },
+  "common": {
+    "tagline": "Intelligent. Adaptatif. Illimité."
+  },
+  "status": {
+    "concept": "Concept",
+    "researchPreview": "Aperçu recherche",
+    "developerConcept": "Concept développeur",
+    "earlyAccess": "Accès anticipé",
+    "comingLater": "À venir plus tard",
+    "platformPreview": "Aperçu plateforme"
+  },
+  "home": {
+    "hero": {
+      "label": "Une nouvelle fondation pour l’informatique intelligente."
+    },
+    "intro": {
+      "title": "Une nouvelle fondation pour l’informatique intelligente.",
+      "body": "Aether Technologies construit un écosystème technologique connecté où l’intelligence artificielle, les logiciels, l’infrastructure cloud, la sécurité et les expériences numériques fonctionnent comme une plateforme unifiée.",
+      "items": {
+        "intelligent": {
+          "title": "Intelligent",
+          "body": "Une technologie qui comprend le contexte, éclaire les décisions et aide à mener un travail qui compte."
+        },
+        "connected": {
+          "title": "Connecté",
+          "body": "Appareils, applications, fichiers et services conçus pour fonctionner au sein d’un même écosystème cohérent."
+        },
+        "secure": {
+          "title": "Sécurisé",
+          "body": "Confidentialité, protection de l’identité et sécurité système pensées dès les fondations."
+        },
+        "humanCentered": {
+          "title": "Centré sur l’humain",
+          "body": "Une technologie conçue pour s’adapter aux personnes, plutôt que d’imposer la complexité."
+        }
+      }
+    },
+    "ecosystem": {
+      "eyebrow": "Écosystème technologique",
+      "title": "Une entreprise. Un écosystème technologique connecté.",
+      "body": "Des systèmes d’exploitation et de l’intelligence artificielle à l’infrastructure cloud, la productivité, la sécurité et les plateformes développeurs — Aether Technologies construit les couches d’un environnement informatique unifié.",
+      "items": {
+        "os": {
+          "title": "Systèmes d’exploitation",
+          "body": "Des plateformes informatiques modernes pour les particuliers, les organisations, les développeurs et les institutions."
+        },
+        "ai": {
+          "title": "Intelligence artificielle",
+          "body": "Assistants, agents intelligents, modèles et capacités d’IA à l’échelle du système."
+        },
+        "cloud": {
+          "title": "Cloud",
+          "body": "Une infrastructure connectée pour les applications, les données, la synchronisation et les services intelligents."
+        },
+        "productivity": {
+          "title": "Productivité",
+          "body": "Des outils pour l’écriture, la communication, l’analyse, la collaboration et le travail créatif."
+        },
+        "security": {
+          "body": "Protection des appareils, des identités, des applications et des données organisationnelles."
+        },
+        "developerPlatform": {
+          "title": "Plateforme développeurs",
+          "body": "Outils, API, frameworks et services pour concevoir les applications de demain."
+        }
+      }
+    },
+    "nova": {
+      "eyebrow": "Présentation de Nova",
+      "title": "Un système d’exploitation conçu autour de l’intelligence.",
+      "body": "Nova AI OS est la plateforme informatique de nouvelle génération d’Aether, conçue pour réunir intelligence artificielle, productivité, sécurité, personnalisation et expériences connectées dans un seul environnement d’exploitation unifié.",
+      "primaryCta": "Explorer Nova",
+      "secondaryCta": "Découvrir la vision",
+      "status": "En cours de développement",
+      "previewLabel": "Aperçu plateforme"
+    },
+    "intelligence": {
+      "title": "Une intelligence qui agit à travers tout le système.",
+      "body": "Aether Intelligence est conçue pour aider à comprendre l’information, créer du contenu, organiser le travail et mener des actions au sein d’un environnement informatique connecté.",
+      "items": {
+        "understand": {
+          "title": "Comprendre",
+          "body": "Interpréter les fichiers, l’information à l’écran, l’intention de l’utilisateur et le contexte pertinent."
+        },
+        "create": {
+          "title": "Créer",
+          "body": "Soutenir l’écriture, la conception de présentations, le design, l’analyse et la création logicielle."
+        },
+        "organize": {
+          "title": "Organiser",
+          "body": "Coordonner fichiers, projets, tâches, réunions et connaissances."
+        },
+        "act": {
+          "title": "Agir",
+          "body": "Exécuter des actions approuvées à travers les applications, tout en préservant le contrôle de l’utilisateur."
+        }
+      },
+      "responsibility": "Conçue dès les fondations autour de la confidentialité, de la transparence, du contrôle utilisateur et des principes d’IA responsable.",
+      "cta": "Explorer Aether Intelligence"
+    },
+    "work": {
+      "title": "Tout ce qu’il faut pour créer et collaborer.",
+      "body": "Aether Work est une future suite de productivité conçue pour la plateforme Nova — des outils pour l’écriture, les données, les présentations, la communication et le travail de projet coordonné.",
+      "workflow": {
+        "title": "Un objectif. Des résultats connectés.",
+        "body": "L’utilisateur formule un objectif. Le système est conçu pour aider à produire un document, des données structurées, une analyse, une présentation, une communication d’équipe et un plan de projet coordonné."
+      },
+      "apps": {
+        "write": {
+          "body": "Rédaction et création de documents pour le travail de connaissance.",
+          "status": "Prévu"
+        },
+        "sheets": {
+          "body": "Données structurées, analyse et calcul.",
+          "status": "Prévu"
+        },
+        "present": {
+          "body": "Présentations et narration visuelle.",
+          "status": "En cours de développement"
+        },
+        "mail": {
+          "body": "Communication et messagerie au sein des équipes.",
+          "status": "Prévu"
+        },
+        "teams": {
+          "body": "Collaboration, réunions et contexte partagé.",
+          "status": "Concept"
+        },
+        "projects": {
+          "body": "Coordination de projets, tâches et livraison.",
+          "status": "Concept"
+        }
+      },
+      "cta": "Explorer les applications"
+    },
+    "cloudSecurity": {
+      "eyebrow": "Infrastructure",
+      "title": "Fondations cloud et sécurité.",
+      "body": "Aether Cloud et Aether Security sont développés comme des couches connectées — une infrastructure pour les données et les applications, et une protection intégrée à chaque couche de la plateforme.",
+      "cloud": {
+        "title": "Une fondation connectée pour les données, les applications et l’IA.",
+        "capabilities": {
+          "storage": "Stockage",
+          "synchronization": "Synchronisation",
+          "compute": "Calcul",
+          "aiInfrastructure": "Infrastructure d’IA",
+          "backup": "Sauvegarde",
+          "enterpriseServices": "Services entreprise"
+        },
+        "cta": "Explorer l’orientation cloud"
+      },
+      "security": {
+        "title": "Une sécurité intégrée à chaque couche.",
+        "capabilities": {
+          "identityProtection": "Protection de l’identité",
+          "deviceSecurity": "Sécurité des appareils",
+          "secureBoot": "Démarrage sécurisé",
+          "dataPrivacy": "Confidentialité des données",
+          "applicationIntegrity": "Intégrité des applications",
+          "enterpriseManagement": "Gestion entreprise"
+        },
+        "cta": "Vue d’ensemble de la sécurité"
+      }
+    },
+    "developers": {
+      "ctaPrimary": "Aperçu développeur",
+      "ctaSecondary": "Explorer la documentation",
+      "concepts": {
+        "api": "Plateforme API",
+        "tools": "Outils développeurs",
+        "connectors": "Connecteurs",
+        "models": "Modèles IA"
+      },
+      "note": "Les outils et la documentation développeurs sont encore à un stade conceptuel précoce. Les API, surfaces SDK et parcours de publication sont prévus — pas encore généralement disponibles.",
+      "codeNote": "Exemple illustratif — surface API proposée, non publiée."
+    },
+    "enterprise": {
+      "status": "Prévu",
+      "audiencesTitle": "Pour qui nous concevons",
+      "capabilitiesTitle": "Orientation des capacités",
+      "audiences": {
+        "enterprise": {
+          "body": "Grandes organisations aux exigences complexes en matière d’identité, d’appareils et de gouvernance des données."
+        },
+        "education": {
+          "body": "Institutions qui ont besoin d’appareils gérés, d’outils accessibles et d’une IA responsable dans les environnements d’apprentissage."
+        },
+        "government": {
+          "title": "Secteur public",
+          "body": "Environnements du secteur public aux exigences strictes de sécurité, de résidence des données et d’audit."
+        },
+        "smallBusiness": {
+          "title": "Petites entreprises",
+          "body": "Des équipes qui ont besoin d’outils performants sans la charge administrative à l’échelle entreprise."
+        },
+        "researchInstitutions": {
+          "title": "Institutions de recherche",
+          "body": "Laboratoires et universités qui explorent les systèmes adaptatifs, l’évaluation et une intelligence respectueuse de la vie privée."
+        },
+        "developerOrganizations": {
+          "title": "Organisations de développeurs",
+          "body": "Des équipes qui construisent sur Nova et ont besoin de SDK, d’API et de parcours de distribution gouvernés."
+        }
+      },
+      "capabilities": {
+        "deviceManagement": {
+          "title": "Gestion des appareils",
+          "body": "Déploiement, configuration et contrôle du cycle de vie des appareils gérés."
+        },
+        "identityAndAccess": {
+          "title": "Identité et accès",
+          "body": "Identité fédérée, contrôle d’accès et administration selon le principe du moindre privilège."
+        },
+        "secureCollaboration": {
+          "title": "Collaboration sécurisée",
+          "body": "Travail partagé avec des autorisations visibles, une provenance claire et des frontières d’export."
+        },
+        "aiTransformation": {
+          "title": "Transformation par l’IA",
+          "body": "Politique, audit et supervision des systèmes intelligents dans les environnements organisationnels."
+        },
+        "applicationDeployment": {
+          "title": "Déploiement d’applications",
+          "body": "Distribution gérée d’applications premières et tierces, avec des capacités déclarées."
+        },
+        "cloudConnectivity": {
+          "title": "Connectivité cloud",
+          "body": "Synchronisation et services cloud avec des contrôles visibles d’escalade et de résidence des données."
+        },
+        "administrativeControl": {
+          "title": "Contrôle administratif",
+          "body": "Administration centralisée des appareils, identités, applications et frontières de données."
+        }
+      },
+      "disclaimer": "Les capacités entreprise décrites ici reflètent une orientation produit et de recherche — pas des fonctionnalités livrées ni des engagements clients."
+    },
+    "labs": {
+      "title": "Explorer l’avenir au-delà des produits d’aujourd’hui.",
+      "body": "Aether Labs explore l’informatique adaptative, l’intelligence privée, les environnements connectés et d’autres initiatives de recherche susceptibles de façonner les futures plateformes Aether.",
+      "status": "Aperçu recherche",
+      "themes": {
+        "adaptiveComputing": {
+          "title": "Informatique adaptative",
+          "body": "Des systèmes qui comprennent le contexte et s’ajustent aux besoins humains."
+        },
+        "privateIntelligence": {
+          "title": "Intelligence privée",
+          "body": "Des capacités d’IA conçues pour préserver le contrôle utilisateur et limiter l’exposition inutile des données."
+        },
+        "connectedEnvironments": {
+          "title": "Environnements connectés",
+          "body": "De nouvelles façons pour les logiciels, les appareils et les espaces physiques de travailler ensemble."
+        }
+      },
+      "cta": "Explorer Aether Labs",
+      "ctaSecondary": "Lire la recherche"
+    },
+    "trust": {
+      "eyebrow": "Confiance et responsabilité",
+      "title": "L’innovation doit mériter la confiance.",
+      "body": "Aether Technologies construit avec la confidentialité, la sécurité, l’IA responsable, l’accessibilité, la durabilité et la transparence comme engagements institutionnels — non comme des ajouts tardifs.",
+      "items": {
+        "privacy": {
+          "body": "Contrôle utilisateur, minimisation des données et frontières claires sur la collecte et l’usage de l’information."
+        },
+        "security": {
+          "body": "Protection des appareils, des identités, des applications et des données organisationnelles à travers la plateforme."
+        },
+        "responsibleAi": {
+          "title": "IA responsable",
+          "body": "Transparence, supervision humaine et évaluation intégrées dès le départ aux systèmes intelligents."
+        },
+        "accessibility": {
+          "body": "Une technologie conçue pour être utilisable par des personnes aux capacités et besoins divers."
+        },
+        "sustainability": {
+          "body": "Une informatique efficace et une utilisation responsable des ressources à mesure que les plateformes évoluent."
+        },
+        "transparency": {
+          "title": "Transparence",
+          "body": "Une communication claire sur l’état des produits, leurs capacités et leurs limites."
+        }
+      }
+    },
+    "newsroom": {
+      "title": "Actualités Aether",
+      "body": "Actualités sur l’orientation produit, les jalons de l’entreprise et la recherche d’Aether Technologies.",
+      "placeholderLabel": "Contenu prévu",
+      "readMore": "Lire la suite",
+      "articles": {
+        "1": {
+          "category": "Actualité produit",
+          "title": "Présentation de la vision derrière Nova AI OS",
+          "excerpt": "Un aperçu de Nova AI OS — la plateforme informatique phare d’Aether et son rôle prévu dans l’écosystème Aether.",
+          "status": "Aperçu plateforme"
+        },
+        "2": {
+          "category": "Annonce entreprise",
+          "title": "Aether ouvre son programme d’intérêt développeur anticipé",
+          "excerpt": "Les développeurs peuvent manifester leur intérêt pour de futurs aperçus SDK, de la documentation et des mises à jour de plateforme.",
+          "status": "Accès anticipé"
+        },
+        "3": {
+          "category": "Histoire de recherche",
+          "title": "Concevoir l’intelligence avec la confidentialité à l’esprit",
+          "excerpt": "Comment Aether Labs explore l’intelligence privée et des capacités d’IA sous contrôle utilisateur.",
+          "status": "Aperçu recherche"
+        }
+      },
+      "cta": "Visiter la salle de presse"
+    },
+    "careers": {
+      "status": "Réseau de talents",
+      "disciplines": {
+        "softwareEngineering": {
+          "title": "Ingénierie logicielle",
+          "body": "Systèmes de plateforme, environnements d’exploitation et infrastructure fondamentale."
+        },
+        "aiAndMachineLearning": {
+          "title": "IA et apprentissage automatique",
+          "body": "Modèles, routage, évaluation et tissu d’intelligence intégrés à la plateforme."
+        },
+        "cybersecurity": {
+          "title": "Cybersécurité",
+          "body": "Identité, protection des appareils et architecture de plateforme sécurisée."
+        },
+        "cloudEngineering": {
+          "title": "Ingénierie cloud",
+          "body": "Stockage, synchronisation, calcul et services connectés à grande échelle."
+        },
+        "productDesign": {
+          "title": "Conception produit",
+          "body": "Stratégie produit, conception d’interaction et systèmes de design pour une informatique sereine."
+        },
+        "uiAndUx": {
+          "title": "UI et UX",
+          "body": "Interfaces, mouvement, accessibilité et exigence de craft à travers l’expérience Nova."
+        },
+        "research": {
+          "body": "Interaction humain-IA, systèmes adaptatifs et intelligence préservant la vie privée."
+        },
+        "businessAndOperations": {
+          "title": "Affaires et opérations",
+          "body": "Programmes, partenariats et fondations opérationnelles à mesure que l’organisation se développe."
+        }
+      },
+      "note": "Les postes et lieux précis seront publiés à mesure que l’organisation se développe. Nous n’inventons ici ni effectifs, ni bureaux, ni calendriers de recrutement.",
+      "ctaPrimary": "Voir les postes ouverts",
+      "ctaSecondary": "Rejoindre notre réseau de talents"
+    },
+    "finalCta": {
+      "tertiaryCta": "Nous contacter"
+    }
+  },
+  "cookies": {
+    "banner": {
+      "storageNote": "Vos choix sont enregistrés uniquement dans le stockage local de votre navigateur. Cette interface consigne des signaux de préférence — ce n’est pas une certification de conformité."
+    },
+    "preferences": {
+      "marketing": {
+        "title": "Marketing"
+      }
+    }
+  }
+}
