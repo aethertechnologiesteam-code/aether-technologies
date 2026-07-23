@@ -90,7 +90,7 @@ export function CookieBanner() {
             <p className="mt-2 text-[length:var(--text-caption)] text-[var(--text-muted)]">
               {t("summary")}{" "}
               <Link
-                href="/cookie-policy"
+                href="/cookies"
                 className="font-medium text-[var(--text-secondary)] underline decoration-[var(--border-strong)] underline-offset-2 hover:text-[var(--text)]"
               >
                 {t("cookiePolicyLink")}

@@ -1,8 +1,4 @@
-"use client";
-
 import Image from "next/image";
-import { useTheme } from "next-themes";
-import { useEffect, useState } from "react";
 import { cn } from "@/lib/utilities/cn";
 
 type ThemeImageProps = {
@@ -18,6 +14,9 @@ type ThemeImageProps = {
   quality?: number;
 };
 
+/**
+ * Theme-aware image without filters, recoloring, or hydration-dependent swaps.
+ */
 export function ThemeImage({
   lightSrc,
   darkSrc,
@@ -30,41 +29,63 @@ export function ThemeImage({
   height,
   quality = 95,
 }: ThemeImageProps) {
-  const { resolvedTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  const src = mounted && resolvedTheme === "dark" ? darkSrc : lightSrc;
-
   if (fill) {
     return (
-      <Image
-        key={src}
-        src={src}
-        alt={alt}
-        fill
-        sizes={sizes ?? "100vw"}
-        priority={priority}
-        quality={quality}
-        className={cn(className)}
-      />
+      <span className={cn("relative block h-full w-full", className)}>
+        <Image
+          src={lightSrc}
+          alt={alt}
+          fill
+          sizes={sizes ?? "100vw"}
+          priority={priority}
+          quality={quality}
+          className={cn(
+            "theme-image-light object-contain object-center",
+          )}
+        />
+        <Image
+          src={darkSrc}
+          alt=""
+          fill
+          sizes={sizes ?? "100vw"}
+          priority={priority}
+          quality={quality}
+          className={cn(
+            "theme-image-dark object-contain object-center",
+          )}
+          aria-hidden="true"
+        />
+      </span>
     );
   }
 
   return (
-    <Image
-      key={src}
-      src={src}
-      alt={alt}
-      width={width ?? 1200}
-      height={height ?? 800}
-      sizes={sizes}
-      priority={priority}
-      quality={quality}
-      className={cn("h-auto w-full", className)}
-    />
+    <span className={cn("relative inline-grid", className)}>
+      <Image
+        src={lightSrc}
+        alt={alt}
+        width={width ?? 1200}
+        height={height ?? 800}
+        sizes={sizes}
+        priority={priority}
+        quality={quality}
+        className={cn(
+          "theme-image-light col-start-1 row-start-1 h-auto w-full",
+        )}
+      />
+      <Image
+        src={darkSrc}
+        alt=""
+        width={width ?? 1200}
+        height={height ?? 800}
+        sizes={sizes}
+        priority={priority}
+        quality={quality}
+        className={cn(
+          "theme-image-dark col-start-1 row-start-1 h-auto w-full",
+        )}
+        aria-hidden="true"
+      />
+    </span>
   );
 }

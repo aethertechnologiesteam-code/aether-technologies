@@ -1,0 +1,228 @@
+{
+  "results": [
+    {
+      "route": "/en",
+      "label": "homepageHero",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F01-corporate-hero.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 547,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/01-corporate-hero.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en",
+      "label": "researchHome",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F08-research-environment.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 489,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/08-research-environment.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/company",
+      "label": "companyAbout",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F02-company-about.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 547,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/02-company-about.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/research",
+      "label": "research",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F08-research-environment.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 489,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/08-research-environment.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/software-engineering",
+      "label": "softwareEngineering",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F03-software-engineering.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 1152,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/03-software-engineering.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/artificial-intelligence",
+      "label": "artificialIntelligence",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F04-artificial-intelligence.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 489,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/04-artificial-intelligence.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/cloud-infrastructure",
+      "label": "cloudInfrastructure",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F05-cloud-infrastructure.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 518,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/05-cloud-infrastructure.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/cybersecurity",
+      "label": "cybersecurity",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F06-cybersecurity.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 489,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/06-cybersecurity.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/data-analytics",
+      "label": "dataAnalytics",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F07-data-analytics.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 518,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/07-data-analytics.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/academy",
+      "label": "academyHero",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F09-academy-hero.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 547,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/09-academy-hero.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/academy",
+      "label": "appliedLearning",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F10-academy-applied-projects.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 460,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/10-academy-applied-projects.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/academy",
+      "label": "mentorship",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F12-career-mentorship.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 518,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/12-career-mentorship.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/academy",
+      "label": "workplaceReadiness",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F11-workplace-readiness.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 489,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/11-workplace-readiness.jpg",
+      "count": 1
+    },
+    {
+      "route": "/en/academy/career-services",
+      "label": "careerServices",
+      "src": "/_next/image?url=%2Fmedia%2Ffinal%2F12-career-mentorship.jpg&w=1920&q=90",
+      "ok": true,
+      "naturalWidth": 460,
+      "complete": true,
+      "placeholderNearby": false,
+      "caption": false,
+      "finalSrc": "/media/final/12-career-mentorship.jpg",
+      "count": 1
+    }
+  ],
+  "failures": [],
+  "map": {
+    "01-corporate-hero.jpg": [
+      "Homepage Hero"
+    ],
+    "02-company-about.jpg": [
+      "Company / About"
+    ],
+    "03-software-engineering.jpg": [
+      "Software Engineering"
+    ],
+    "04-artificial-intelligence.jpg": [
+      "Artificial Intelligence"
+    ],
+    "05-cloud-infrastructure.jpg": [
+      "Cloud & Infrastructure"
+    ],
+    "06-cybersecurity.jpg": [
+      "Cybersecurity"
+    ],
+    "07-data-analytics.jpg": [
+      "Data & Analytics"
+    ],
+    "08-research-environment.jpg": [
+      "Research",
+      "Homepage Research preview"
+    ],
+    "09-academy-hero.jpg": [
+      "Academy Hero"
+    ],
+    "10-academy-applied-projects.jpg": [
+      "Applied Learning",
+      "Project Types (registry only — not rendered adjacent to Applied Learning)"
+    ],
+    "11-workplace-readiness.jpg": [
+      "Workplace Readiness"
+    ],
+    "12-career-mentorship.jpg": [
+      "Mentorship",
+      "Career Services"
+    ]
+  },
+  "mediaFinal": {
+    "corporateHero": "/media/final/01-corporate-hero.jpg",
+    "companyAbout": "/media/final/02-company-about.jpg",
+    "softwareEngineering": "/media/final/03-software-engineering.jpg",
+    "artificialIntelligence": "/media/final/04-artificial-intelligence.jpg",
+    "cloudInfrastructure": "/media/final/05-cloud-infrastructure.jpg",
+    "cybersecurity": "/media/final/06-cybersecurity.jpg",
+    "dataAnalytics": "/media/final/07-data-analytics.jpg",
+    "researchEnvironment": "/media/final/08-research-environment.jpg",
+    "academyHero": "/media/final/09-academy-hero.jpg",
+    "academyAppliedProjects": "/media/final/10-academy-applied-projects.jpg",
+    "workplaceReadiness": "/media/final/11-workplace-readiness.jpg",
+    "careerMentorship": "/media/final/12-career-mentorship.jpg"
+  }
+}

@@ -1,9 +1,9 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { AetherLogo } from "@/components/brand/aether-logo";
-import { NewsletterForm } from "@/components/forms/newsletter-form";
+import { LocaleSwitcher } from "@/components/locale/locale-switcher";
 import { CookiePreferencesTrigger } from "@/components/privacy/cookie-preferences";
+import { ThemeToggle } from "@/components/theme/theme-toggle";
 import { Container } from "@/components/ui/container";
-import { StatusPill } from "@/components/ui/status-pill";
 import { footerGroups, footerLegalLinks } from "@/data/navigation";
 import { localeNames, type Locale } from "@/lib/i18n/config";
 import { Link } from "@/lib/i18n/navigation";
@@ -22,13 +22,11 @@ export async function SiteFooter() {
   const locale = (await getLocale()) as Locale;
   const tFooter = await getTranslations("footer");
   const tNav = await getTranslations("nav");
-  const tNewsletter = await getTranslations("footer.newsletter");
+  const year = new Date().getFullYear();
 
   return (
-    <footer className="site-footer relative overflow-hidden border-t border-[var(--border)]">
-      <div aria-hidden="true" className="footer-atmosphere absolute inset-0 -z-10" />
-
-      <Container className="relative pt-[clamp(3.25rem,5.5vw,4.75rem)] pb-8">
+    <footer className="site-footer border-t border-[var(--border)]">
+      <Container className="pt-[clamp(3.25rem,5.5vw,4.75rem)] pb-8">
         <div className="grid gap-14 lg:grid-cols-[minmax(0,17.5rem)_minmax(0,1fr)] lg:gap-20">
           <div className="max-w-[17.5rem]">
             <AetherLogo showWordmark />
@@ -38,17 +36,11 @@ export async function SiteFooter() {
             <p className="mt-3 text-[length:var(--text-caption)] leading-relaxed text-[var(--text-muted)]">
               {tFooter("supporting")}
             </p>
-            <div className="mt-6 flex flex-wrap items-center gap-3">
-              <StatusPill>{tFooter("statusLabel")}</StatusPill>
-            </div>
-            <p className="mt-3 max-w-[16rem] text-[length:var(--text-caption)] leading-relaxed text-[var(--text-muted)]">
-              {tFooter("productStatus")}
-            </p>
           </div>
 
           <nav
             aria-label={tFooter("navigationLabel")}
-            className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6"
+            className="grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5"
           >
             {footerGroups.map((group) => (
               <div key={group.titleKey} className="min-w-0">
@@ -71,26 +63,21 @@ export async function SiteFooter() {
           </nav>
         </div>
 
-        <div className="newsletter-panel mt-14 grid gap-6 px-5 py-6 sm:px-7 sm:py-7 lg:grid-cols-[minmax(0,20rem)_minmax(0,1fr)] lg:items-start lg:gap-12">
-          <div>
-            <h2 className="font-[family-name:var(--font-display)] text-[length:var(--text-h3)] font-semibold tracking-[-0.02em] text-[var(--text)]">
-              {tNewsletter("title")}
-            </h2>
-            <p className="mt-2.5 max-w-sm text-[length:var(--text-small)] leading-relaxed text-[var(--text-secondary)]">
-              {tNewsletter("body")}
-            </p>
-          </div>
-          <NewsletterForm compact />
-        </div>
-
-        <div className="mt-10 flex flex-col gap-4 border-t border-[var(--border)] pt-6 sm:flex-row sm:items-center sm:justify-between">
-          <div className="space-y-1">
-            <p className="text-[length:var(--text-caption)] text-[var(--text-muted)]">
-              {tFooter("copyright")}
-            </p>
-            <p className="text-[length:var(--text-caption)] text-[var(--text-muted)]">
-              {tFooter("languageNote", { language: localeNames[locale] })}
-            </p>
+        <div className="mt-10 flex flex-col gap-5 border-t border-[var(--border)] pt-6">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div className="space-y-1">
+              <p className="text-[length:var(--text-caption)] text-[var(--text-muted)]">
+                {tFooter("copyright", { year })}
+              </p>
+              <p className="text-[length:var(--text-caption)] text-[var(--text-muted)]">
+                {tFooter("languageNote", { language: localeNames[locale] })}
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-3">
+              <LocaleSwitcher />
+              <ThemeToggle />
+              <CookiePreferencesTrigger />
+            </div>
           </div>
           <ul className="flex flex-wrap gap-x-5 gap-y-2">
             {footerLegalLinks.map((link) => (
@@ -102,9 +89,6 @@ export async function SiteFooter() {
                 </Link>
               </li>
             ))}
-            <li>
-              <CookiePreferencesTrigger />
-            </li>
           </ul>
         </div>
       </Container>

@@ -1,19 +1,16 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { AetherHero } from "@/components/hero/aether-hero";
+import { AcademyPreviewSection } from "@/components/sections/academy-preview-section";
+import { CapabilitiesSection } from "@/components/sections/capabilities-section";
 import { CareersPreviewSection } from "@/components/sections/careers-preview-section";
-import { CloudSecuritySection } from "@/components/sections/cloud-security-section";
-import { DevelopersSection } from "@/components/sections/developers-section";
-import { EcosystemSection } from "@/components/sections/ecosystem-section";
-import { EnterpriseSection } from "@/components/sections/enterprise-section";
+import { EngineeringSection } from "@/components/sections/engineering-section";
 import { FinalCtaSection } from "@/components/sections/final-cta-section";
-import { IntelligenceSection } from "@/components/sections/intelligence-section";
+import { FocusAreasSection } from "@/components/sections/focus-areas-section";
+import { InnovationPreviewSection } from "@/components/sections/innovation-preview-section";
 import { IntroSection } from "@/components/sections/intro-section";
-import { LabsSection } from "@/components/sections/labs-section";
 import { NewsroomPreviewSection } from "@/components/sections/newsroom-preview-section";
-import { NovaChapterSection } from "@/components/sections/nova-chapter-section";
 import { TrustSection } from "@/components/sections/trust-section";
-import { WorkSection } from "@/components/sections/work-section";
 import { isLocale } from "@/lib/i18n/config";
 import { buildPageMetadata } from "@/lib/seo/metadata";
 
@@ -39,17 +36,14 @@ export default async function HomePage({ params }: PageProps) {
     <>
       <AetherHero />
       <IntroSection />
-      <EcosystemSection />
-      <NovaChapterSection />
-      <IntelligenceSection />
-      <WorkSection />
-      <CloudSecuritySection />
-      <DevelopersSection />
-      <EnterpriseSection />
-      <LabsSection />
+      <CapabilitiesSection />
+      <EngineeringSection />
+      <FocusAreasSection />
       <TrustSection />
-      <NewsroomPreviewSection />
+      <AcademyPreviewSection />
+      <InnovationPreviewSection />
       <CareersPreviewSection />
+      <NewsroomPreviewSection />
       <FinalCtaSection />
     </>
   );

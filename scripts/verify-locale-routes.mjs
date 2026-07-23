@@ -1,85 +1,102 @@
 import http from "node:http";
 
+const base = process.env.AETHER_BASE_URL || "http://localhost:3000";
+const routes = [
+  "",
+  "/what-we-do",
+  "/artificial-intelligence",
+  "/software-engineering",
+  "/cloud-infrastructure",
+  "/cybersecurity",
+  "/data-analytics",
+  "/enterprise-technology",
+  "/developer-platforms",
+  "/industries",
+  "/research",
+  "/company",
+  "/careers",
+  "/insights",
+  "/contact",
+  "/privacy",
+  "/terms",
+  "/cookies",
+  "/accessibility",
+  "/candidate-privacy",
+  "/academy/applicant-privacy",
+  "/academy",
+  "/academy/find-your-path",
+  "/academy/programs",
+  "/academy/programs/school-pathways",
+  "/academy/programs/graduate-launch",
+  "/academy/programs/university-bridge",
+  "/academy/programs/internship-program",
+  "/academy/programs/employee-development",
+  "/academy/programs/professional-enterprise-training",
+  "/academy/learning-paths",
+  "/academy/schools",
+  "/academy/schools/software-engineering",
+  "/academy/schools/artificial-intelligence",
+  "/academy/schools/cybersecurity",
+  "/academy/schools/cloud-infrastructure",
+  "/academy/schools/data",
+  "/academy/schools/product-design",
+  "/academy/schools/business-technology",
+  "/academy/schools/research-advanced-technology",
+  "/academy/high-school-students",
+  "/academy/high-school-graduates",
+  "/academy/university-students",
+  "/academy/university-graduates",
+  "/academy/professionals",
+  "/academy/career-changers",
+  "/academy/aether-employees",
+  "/academy/organizations",
+  "/academy/internships",
+  "/academy/employee-development",
+  "/academy/professional-training",
+  "/academy/enterprise-training",
+  "/academy/career-services",
+  "/academy/admissions",
+  "/academy/scholarships",
+  "/academy/student-projects",
+  "/academy/faq",
+  "/academy/apply",
+];
+
 function get(path) {
   return new Promise((resolve, reject) => {
     http
-      .get(`http://localhost:3002${path}`, (res) => {
+      .get(`${base}${path}`, (response) => {
         let body = "";
-        res.on("data", (c) => (body += c));
-        res.on("end", () => resolve({ status: res.statusCode, body }));
+        response.on("data", (chunk) => (body += chunk));
+        response.on("end", () => resolve({ status: response.statusCode, body }));
       })
       .on("error", reject);
   });
 }
 
-const phrases = [
-  "Flagship Platform",
-  "Join updates",
-  "Intelligence integrated across the system",
-  "Explore the vision",
-  "Join the preview list",
-];
-
-const routes = [
-  "/",
-  "/nova",
-  "/products",
-  "/ai",
-  "/developers",
-  "/research",
-  "/about",
-  "/careers",
-  "/newsroom",
-  "/support",
-  "/contact",
-  "/privacy",
-  "/terms",
-  "/cookie-policy",
-  "/responsible-ai",
-  "/accessibility",
-  "/security",
-  "/security-reporting",
-];
-
 let failed = false;
-
-for (const loc of ["ar", "he", "fr", "en"]) {
+for (const locale of ["en", "ar", "he"]) {
   for (const route of routes) {
-    const path = `/${loc}${route === "/" ? "" : route}`;
-    const { status, body } = await get(path || `/${loc}`);
+    const path = `/${locale}${route}`;
+    const { status, body } = await get(path);
     if (status !== 200) {
       console.error("FAIL status", path, status);
       failed = true;
-      continue;
     }
-    if (loc !== "en" && route === "/nova") {
-      const hits = phrases.filter((p) => body.includes(p));
-      if (hits.length) {
-        console.error("FAIL english phrases", path, hits);
-        failed = true;
-      }
+    if (/\b(?:Nova|NOVA)\b|AI OS|operating system/.test(body)) {
+      console.error("FAIL obsolete public copy", path);
+      failed = true;
     }
   }
-  const home = await get(`/${loc}`);
-  const dir = (home.body.match(/dir="(rtl|ltr)"/) || [])[1];
-  const lang = (home.body.match(/lang="([^"]+)"/) || [])[1];
-  const expectDir = loc === "ar" || loc === "he" ? "rtl" : "ltr";
-  if (dir !== expectDir || lang !== loc) {
-    console.error("FAIL dir/lang", loc, { dir, lang, expectDir });
+
+  const { body } = await get(`/${locale}`);
+  const direction = (body.match(/dir="(rtl|ltr)"/) || [])[1];
+  const language = (body.match(/lang="([^"]+)"/) || [])[1];
+  const expectedDirection = locale === "en" ? "ltr" : "rtl";
+  if (direction !== expectedDirection || language !== locale) {
+    console.error("FAIL locale document attributes", locale, { direction, language });
     failed = true;
-  } else {
-    console.log("OK", loc, "dir/lang", dir, lang);
   }
 }
-
-const arNova = await get("/ar/nova");
-console.log(
-  "AR nova sample includes Arabic:",
-  /[\u0600-\u06FF]/.test(arNova.body),
-);
-console.log(
-  "AR nova forbidden hits:",
-  phrases.filter((p) => arNova.body.includes(p)),
-);
 
 process.exit(failed ? 1 : 0);

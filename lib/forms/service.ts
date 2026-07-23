@@ -1,55 +1,70 @@
-export type FormKind =
-  | "contact"
-  | "developer"
-  | "talent"
-  | "nova-waitlist"
-  | "newsletter";
+export type FormKind = "contact" | "talent";
 
 export type FormPayload = Record<string, unknown>;
 
 export type FormResult =
   | { ok: true; id: string }
-  | { ok: false; code: "NOT_CONFIGURED" | "VALIDATION" | "NETWORK"; message: string };
+  | {
+      ok: false;
+      code: "NOT_CONFIGURED" | "VALIDATION" | "NETWORK" | "SPAM";
+      fieldErrors?: string[];
+    };
 
 /**
- * Adapter for form backends. Wire your provider here without faking success in production.
- * Set NEXT_PUBLIC_FORMS_ENABLED=true and implement submitToProvider.
+ * Client adapter for form endpoints. A successful response must mean that a
+ * configured server-side delivery adapter accepted the submission.
  */
 export async function submitForm(
   kind: FormKind,
   payload: FormPayload,
 ): Promise<FormResult> {
-  const enabled = process.env.NEXT_PUBLIC_FORMS_ENABLED === "true";
-
-  if (!enabled) {
-    if (process.env.NODE_ENV === "development") {
-      console.info(`[forms] mock accept (${kind})`, payload);
-      return {
-        ok: false,
-        code: "NOT_CONFIGURED",
-        message: "Form backend is not configured. Submission validated locally only.",
-      };
-    }
+  if (kind !== "contact") {
     return {
       ok: false,
       code: "NOT_CONFIGURED",
-      message: "Form backend is not configured.",
     };
   }
 
-  // Integration point — replace with fetch('/api/forms', ...) or provider SDK.
-  return submitToProvider(kind, payload);
-}
+  try {
+    const response = await fetch("/api/forms/contact", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    const result: unknown = await response.json();
 
-async function submitToProvider(
-  kind: FormKind,
-  payload: FormPayload,
-): Promise<FormResult> {
-  void kind;
-  void payload;
-  return {
-    ok: false,
-    code: "NOT_CONFIGURED",
-    message: "Form provider adapter is enabled but not implemented yet.",
-  };
+    if (typeof result === "object" && result !== null && "ok" in result) {
+      if (
+        result.ok === true &&
+        "id" in result &&
+        typeof result.id === "string" &&
+        result.id.length > 0
+      ) {
+        return { ok: true, id: result.id };
+      }
+
+      if (
+        result.ok === false &&
+        "code" in result &&
+        ["NOT_CONFIGURED", "VALIDATION", "NETWORK", "SPAM"].includes(
+          String(result.code),
+        )
+      ) {
+        return {
+          ok: false,
+          code: result.code as Exclude<FormResult, { ok: true }>["code"],
+          fieldErrors:
+            "fieldErrors" in result && Array.isArray(result.fieldErrors)
+              ? result.fieldErrors.filter(
+                  (field): field is string => typeof field === "string",
+                )
+              : undefined,
+        };
+      }
+    }
+  } catch {
+    // Network and malformed-response failures share one localized client state.
+  }
+
+  return { ok: false, code: "NETWORK" };
 }

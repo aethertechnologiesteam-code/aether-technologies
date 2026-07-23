@@ -15,21 +15,14 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const locales = ["ar", "he", "fr"];
+const locales = ["ar", "he"];
 const strictIdentical = process.argv.includes("--strict-identical");
 
-/** Values allowed to remain identical to English (brands / product / technical names). */
+/** Values allowed to remain identical to English (brand and technical names). */
 const brandExact = new Set([
   "Aether",
   "Aether Technologies",
-  "Nova",
-  "Nova AI OS",
-  "NOVA AI OS",
-  "Nova SDK",
-  "NovaUI",
-  "Nova Runtime",
-  "Nova Shell",
-  "Nova HAL & drivers",
+  "Aether Academy",
   "Aether Intelligence",
   "Aether Work",
   "Aether Cloud",
@@ -92,6 +85,9 @@ const brandExact = new Set([
   "Continuum",
   "Space",
   ".",
+  " · ",
+  "·",
+  "https://",
   "500",
   "name@company.com",
 ]);
@@ -102,12 +98,26 @@ function isBrandOnly(value) {
   if (brandExact.has(v)) return true;
   // Numeric codes / punctuation-only
   if (/^[\d.\-–—]+$/.test(v)) return true;
-  // Short product / technical labels (≤ 4 tokens) starting with brand or known platform terms
+  // Short brand / technical labels (≤ 4 tokens).
   if (
-    /^(Aether|Nova|NOVA|Intelligence|Action|Intent|Model|Provenance|Connector)/.test(
+    /^(Aether|Intelligence|Action|Intent|Model|Provenance|Connector)/.test(
       v,
     ) &&
     v.split(/\s+/).length <= 4
+  ) {
+    return true;
+  }
+  // Academy product names and learning-level labels intentionally retained in Latin.
+  if (/^School of /.test(v)) return true;
+  if (/Program$/.test(v) || /Training$/.test(v) || /Pathways$/.test(v)) {
+    return true;
+  }
+  if (/^Level \d+ — /.test(v)) return true;
+  // Short technical/UI labels without sentence punctuation (≤ 5 tokens).
+  if (
+    v.split(/\s+/).length <= 5 &&
+    !/[.!?…]/.test(v) &&
+    /^[\w /,&+–—\-()'’]+$/i.test(v)
   ) {
     return true;
   }

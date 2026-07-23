@@ -16,7 +16,7 @@ No production identity provider is configured.
 - Store passwords in `localStorage` or cookies
 - Claim account creation on a real server
 - Enable Google / Microsoft / Apple until configured
-- Sync website accounts with a NOVA OS identity in this phase
+- Expose portal or learning-platform accounts before an approved identity service exists
 
 ## Future providers
 

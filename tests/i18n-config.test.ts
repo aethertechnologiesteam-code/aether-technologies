@@ -11,7 +11,7 @@ import {
 
 describe("i18n config", () => {
   it("only exposes fully functional locales in the active set", () => {
-    expect([...locales]).toEqual(["en", "ar", "he", "fr"]);
+    expect([...locales]).toEqual(["en", "ar", "he"]);
     expect(fullyTranslatedLocales).toEqual(locales);
   });
 
@@ -26,7 +26,6 @@ describe("i18n config", () => {
     expect(isRtl("ar")).toBe(true);
     expect(isRtl("he")).toBe(true);
     expect(isRtl("en")).toBe(false);
-    expect(isRtl("fr")).toBe(false);
   });
 
   it("validates locale codes", () => {

@@ -6,7 +6,7 @@ export default createMiddleware(routing);
 export const config = {
   matcher: [
     "/",
-    "/(en|ar|he|fr)/:path*",
+    "/(en|ar|he)/:path*",
     "/((?!api|_next|_vercel|.*\\..*).*)",
   ],
 };

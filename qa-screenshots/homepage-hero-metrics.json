@@ -1,0 +1,18 @@
+{
+  "previousAspectRatio": "10 / 11",
+  "correctedAspectRatio": "4 / 3",
+  "renderedCssWidth": 719,
+  "renderedCssHeight": 539,
+  "currentSrc": "http://localhost:3000/_next/image?url=%2Fmedia%2Ffinal%2F01-corporate-hero.jpg&w=1600&q=100",
+  "selectedSrcWidthParam": 1600,
+  "decodedBitmapWidth": 1600,
+  "decodedBitmapHeight": 679,
+  "elementNaturalWidth": 640,
+  "objectFit": "cover",
+  "objectPosition": "67% 50%",
+  "transform": "none",
+  "filter": "none",
+  "opacity": "1",
+  "sizes": "(min-width: 1440px) 640px, (min-width: 1024px) 48vw, 100vw",
+  "contentType": "image/jpeg"
+}

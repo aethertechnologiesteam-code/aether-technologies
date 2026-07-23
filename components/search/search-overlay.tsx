@@ -28,64 +28,69 @@ type SearchCategory = {
 
 const searchIndex: SearchCategory[] = [
   {
-    id: "products",
-    labelKey: "search.categories.products",
+    id: "company",
+    labelKey: "search.groups.company",
     items: [
-      { href: "/nova", labelKey: "search.items.novaOs" },
-      { href: "/ai", labelKey: "search.items.aetherIntelligence" },
-      { href: "/products", labelKey: "search.items.productCatalog" },
-      { href: "/products#work", labelKey: "search.items.aetherWork" },
-      { href: "/products#cloud", labelKey: "search.items.aetherCloud" },
+      { href: "/company", labelKey: "search.items.company" },
+      { href: "/company#mission", labelKey: "search.items.mission" },
+      { href: "/company#principles", labelKey: "search.items.principles" },
+      { href: "/careers", labelKey: "search.items.careers" },
+      { href: "/contact", labelKey: "search.items.contact" },
     ],
   },
   {
-    id: "docs",
-    labelKey: "search.categories.docs",
+    id: "capabilities",
+    labelKey: "search.groups.capabilities",
     items: [
-      { href: "/developers#documentation", labelKey: "search.items.documentation" },
-      { href: "/developers#api-reference", labelKey: "search.items.apiReference" },
-      { href: "/developers#design", labelKey: "search.items.designGuidelines" },
-      { href: "/developers#samples", labelKey: "search.items.codeSamples" },
+      { href: "/what-we-do", labelKey: "search.items.capabilities" },
+    ],
+  },
+  {
+    id: "innovation",
+    labelKey: "search.groups.innovation",
+    items: [
+      { href: "/research", labelKey: "search.items.research" },
+    ],
+  },
+  {
+    id: "academy",
+    labelKey: "search.groups.academy",
+    items: [{ href: "/academy", labelKey: "search.items.academy" }],
+  },
+  {
+    id: "responsibility",
+    labelKey: "search.groups.responsibility",
+    items: [
+      { href: "/company#principles", labelKey: "search.items.responsibility" },
+      {
+        href: "/company#principles",
+        labelKey: "search.items.sustainability",
+      },
+      { href: "/privacy", labelKey: "search.items.privacy" },
+      { href: "/cybersecurity", labelKey: "search.items.security" },
+      { href: "/accessibility", labelKey: "search.items.accessibility" },
+    ],
+  },
+  {
+    id: "careers",
+    labelKey: "search.groups.careers",
+    items: [
+      { href: "/careers", labelKey: "search.items.careers" },
+      { href: "/careers#open-opportunities", labelKey: "search.items.talentNetwork" },
     ],
   },
   {
     id: "newsroom",
-    labelKey: "search.categories.newsroom",
-    items: [
-      { href: "/newsroom", labelKey: "search.items.newsroomHome" },
-      { href: "/newsroom#press", labelKey: "search.items.pressReleases" },
-      { href: "/newsroom#media", labelKey: "search.items.mediaAssets" },
-    ],
+    labelKey: "search.groups.newsroom",
+    items: [{ href: "/insights", labelKey: "search.items.newsroom" }],
   },
   {
-    id: "research",
-    labelKey: "search.categories.research",
+    id: "legal",
+    labelKey: "search.groups.legal",
     items: [
-      { href: "/research", labelKey: "search.items.researchHome" },
-      {
-        href: "/research#responsible-ai",
-        labelKey: "search.items.responsibleAi",
-      },
-      { href: "/research#publications", labelKey: "search.items.publications" },
-    ],
-  },
-  {
-    id: "support",
-    labelKey: "search.categories.support",
-    items: [
-      { href: "/support", labelKey: "search.items.supportHome" },
-      { href: "/support#downloads", labelKey: "search.items.downloads" },
-      { href: "/support#troubleshooting", labelKey: "search.items.troubleshooting" },
-      { href: "/support#status", labelKey: "search.items.serviceStatus" },
-    ],
-  },
-  {
-    id: "company",
-    labelKey: "search.categories.company",
-    items: [
-      { href: "/about", labelKey: "search.items.about" },
-      { href: "/careers", labelKey: "search.items.careers" },
-      { href: "/contact", labelKey: "search.items.contact" },
+      { href: "/privacy", labelKey: "search.items.privacy" },
+      { href: "/terms", labelKey: "search.items.terms" },
+      { href: "/cookies", labelKey: "search.items.cookies" },
     ],
   },
 ];
@@ -210,46 +215,48 @@ export function SearchOverlay({ open, onClose }: SearchOverlayProps) {
           <label htmlFor={`${dialogId}-input`} className="sr-only">
             {tSearch("inputLabel")}
           </label>
-          <div className="flex items-center gap-3">
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              aria-hidden="true"
-              className="shrink-0 text-[var(--text-muted)]"
-            >
-              <circle cx="11" cy="11" r="6.5" stroke="currentColor" strokeWidth="1.75" />
-              <path
-                d="M16 16l4.5 4.5"
-                stroke="currentColor"
-                strokeWidth="1.75"
-                strokeLinecap="round"
+          <div className="search-overlay__row flex items-center gap-3">
+            <div className="search-overlay__field relative min-w-0 flex-1">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+                className="search-overlay__icon pointer-events-none absolute top-1/2 start-3.5 -translate-y-1/2"
+              >
+                <circle cx="11" cy="11" r="6.5" stroke="currentColor" strokeWidth="1.6" />
+                <path
+                  d="M16 16l4.5 4.5"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                />
+              </svg>
+              <input
+                ref={inputRef}
+                id={`${dialogId}-input`}
+                type="search"
+                value={query}
+                onChange={(event) => setQuery(event.target.value)}
+                onKeyDown={onInputKeyDown}
+                placeholder={tSearch("placeholder")}
+                className="search-overlay__input"
+                autoComplete="off"
+                spellCheck={false}
               />
-            </svg>
-            <input
-              ref={inputRef}
-              id={`${dialogId}-input`}
-              type="search"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              onKeyDown={onInputKeyDown}
-              placeholder={tSearch("placeholder")}
-              className="min-h-11 flex-1 bg-transparent text-[length:var(--text-body)] text-[var(--text)] outline-none placeholder:text-[var(--text-muted)]"
-              autoComplete="off"
-              spellCheck={false}
-            />
+            </div>
             <button
               type="button"
-              className="inline-flex h-9 min-w-9 items-center justify-center rounded-full border border-[var(--border)] text-[var(--text-small)] font-semibold text-[var(--text-secondary)] transition-colors hover:bg-[var(--bg-soft)] hover:text-[var(--text)]"
+              className="search-overlay__close"
               aria-label={tSearch("close")}
               onClick={resetAndClose}
             >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path
                   d="M6 6l12 12M18 6L6 18"
                   stroke="currentColor"
-                  strokeWidth="1.75"
+                  strokeWidth="1.7"
                   strokeLinecap="round"
                 />
               </svg>

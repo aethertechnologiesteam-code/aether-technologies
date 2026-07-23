@@ -11,7 +11,7 @@ import {
 } from "@/lib/validation/schemas";
 
 export function TalentNetworkForm() {
-  const t = useTranslations("careers.form");
+  const t = useTranslations("forms.talentNetwork");
   const tCommon = useTranslations("common");
   const [serverMessage, setServerMessage] = useState<string | null>(null);
   const [serverOk, setServerOk] = useState(false);
@@ -40,7 +40,7 @@ export function TalentNetworkForm() {
     void values;
     await new Promise((r) => setTimeout(r, 400));
     setServerOk(false);
-    setServerMessage(t("backendDisconnected"));
+    setServerMessage(t("notConfigured"));
     reset(undefined, { keepValues: true });
   }
 
@@ -57,7 +57,7 @@ export function TalentNetworkForm() {
           <label htmlFor="talent-name">{t("fields.name")}</label>
           <input id="talent-name" autoComplete="name" {...register("name")} />
           {errors.name ? (
-            <p className="form-error">{errors.name.message}</p>
+            <p className="form-error">{t("validation.name")}</p>
           ) : null}
         </div>
         <div className="form-field">
@@ -69,7 +69,7 @@ export function TalentNetworkForm() {
             {...register("email")}
           />
           {errors.email ? (
-            <p className="form-error">{errors.email.message}</p>
+            <p className="form-error">{t("validation.email")}</p>
           ) : null}
         </div>
       </div>
@@ -79,7 +79,7 @@ export function TalentNetworkForm() {
           <label htmlFor="talent-discipline">{t("fields.discipline")}</label>
           <input id="talent-discipline" {...register("discipline")} />
           {errors.discipline ? (
-            <p className="form-error">{errors.discipline.message}</p>
+            <p className="form-error">{t("validation.discipline")}</p>
           ) : null}
         </div>
         <div className="form-field">
@@ -97,7 +97,7 @@ export function TalentNetworkForm() {
           {...register("link")}
         />
         {errors.link ? (
-          <p className="form-error">{errors.link.message}</p>
+          <p className="form-error">{t("validation.link")}</p>
         ) : null}
       </div>
 
@@ -105,7 +105,7 @@ export function TalentNetworkForm() {
         <label htmlFor="talent-message">{t("fields.message")}</label>
         <textarea id="talent-message" rows={5} {...register("message")} />
         {errors.message ? (
-          <p className="form-error">{errors.message.message}</p>
+          <p className="form-error">{t("validation.message")}</p>
         ) : null}
       </div>
 
@@ -124,7 +124,7 @@ export function TalentNetworkForm() {
           </span>
         </label>
         {errors.consent ? (
-          <p className="form-error">{errors.consent.message}</p>
+          <p className="form-error">{t("validation.consent")}</p>
         ) : null}
       </div>
 

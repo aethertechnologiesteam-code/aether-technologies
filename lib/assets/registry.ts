@@ -1,105 +1,199 @@
-/**
- * Centralized Nova product stills — one subject per chapter.
- * Never reuse the hero desktop across product chapters when a
- * dedicated still exists. Single-theme stills stay unfiltered;
- * the frame adapts to the page theme.
- */
-
+/** Official brand marks — theme-aware logos. */
 export const brandAssets = {
   aether: {
     symbol: {
-      light: "/brand/aether/aether-mark-on-light.png",
-      dark: "/brand/aether/aether-mark-on-dark.png",
+      light: "/brand/aether/aether-logo-on-light.png",
+      dark: "/brand/aether/aether-logo-on-dark.png",
     },
-    lockup: {
-      light: "/brand/aether/aether-lockup-light.png",
-      dark: "/brand/aether/aether-lockup-dark.png",
-    },
-    wave: {
-      light: "/brand/aether/aether-wave-background-light.png",
-      dark: "/brand/aether/aether-wave-background-dark.png",
-    },
-  },
-  nova: {
-    icon: {
-      light: "/brand/nova/nova-icon-light.png",
-      dark: "/brand/nova/nova-icon-dark.png",
-    },
-    /**
-     * Scene map — 1024×576 masters in /public/brand/nova.
-     * `pair`: swap by resolved theme.
-     * `fixed`: one supplied subject (no silent substitute).
-     */
-    scenes: {
-      hero: {
-        kind: "pair" as const,
-        light: "/brand/nova/nova-desktop-light.png",
-        dark: "/brand/nova/nova-desktop-dark.png",
-        labelKey: "hero" as const,
-      },
-      launcher: {
-        kind: "fixed" as const,
-        src: "/brand/nova/nova-desktop-dark-launcher.png",
-        labelKey: "launcher" as const,
-      },
-      assistant: {
-        kind: "fixed" as const,
-        src: "/brand/nova/nova-desktop-dark-assistant.png",
-        labelKey: "assistant" as const,
-      },
-      settings: {
-        kind: "fixed" as const,
-        src: "/brand/nova/nova-desktop-light-settings.png",
-        labelKey: "settings" as const,
-      },
-      multitasking: {
-        kind: "fixed" as const,
-        src: "/brand/nova/nova-desktop-dark-workspace.png",
-        labelKey: "multitasking" as const,
-      },
-      productivity: {
-        kind: "fixed" as const,
-        src: "/brand/nova/nova-desktop-light-productivity.png",
-        labelKey: "productivity" as const,
-      },
-    },
-    /** Emergency fallbacks if a scene asset fails to decode */
-    legacy: {
-      light: "/brand/nova/nova-desktop-light.png",
-      dark: "/brand/nova/nova-desktop-dark.png",
-    },
-    wave: {
-      light: "/brand/nova/nova-wave-light.png",
-      dark: "/brand/nova/nova-wave-dark.png",
+    logo: {
+      onLight: "/brand/aether/aether-logo-on-light.png",
+      onDark: "/brand/aether/aether-logo-on-dark.png",
     },
   },
 } as const;
 
-export type NovaScene = keyof typeof brandAssets.nova.scenes;
+/**
+ * Single source of truth for editorial photography.
+ * Files live only under /public/media/final/.
+ */
+export const mediaFinal = {
+  corporateHero: "/media/final/01-corporate-hero.jpg",
+  corporateHeroCard: "/media/final/01-corporate-hero-card.jpg",
+  companyAbout: "/media/final/02-company-about.jpg",
+  softwareEngineering: "/media/final/03-software-engineering.jpg",
+  artificialIntelligence: "/media/final/04-artificial-intelligence.jpg",
+  cloudInfrastructure: "/media/final/05-cloud-infrastructure.jpg",
+  cybersecurity: "/media/final/06-cybersecurity.jpg",
+  dataAnalytics: "/media/final/07-data-analytics.jpg",
+  researchEnvironment: "/media/final/08-research-environment.jpg",
+  academyHero: "/media/final/09-academy-hero.jpg",
+  academyAppliedProjects: "/media/final/10-academy-applied-projects.jpg",
+  workplaceReadiness: "/media/final/11-workplace-readiness.jpg",
+  careerMentorship: "/media/final/12-career-mentorship.jpg",
+} as const;
+
+type MediaSpec = {
+  src: string;
+  aspectRatio: string;
+  objectPosition: string;
+  quality: 90 | 95 | 100;
+  sizes: string;
+  priority?: boolean;
+  width?: number;
+  height?: number;
+};
+
+/**
+ * Section → asset registry.
+ * Paths always resolve through mediaFinal.
+ *
+ * Asset 10 is registered for Applied Learning and Project Types, but those
+ * sections must not both render it on the same view (adjacent-section rule).
+ * Asset 12 is shared by Mentorship and Career Services (separate pages).
+ */
+export const mediaRegistry = {
+  homepageHero: {
+    src: mediaFinal.corporateHeroCard,
+    /** Intrinsic pixel size of 01-corporate-hero-card.jpg (10:11). */
+    width: 1222,
+    height: 1344,
+    aspectRatio: "10 / 11",
+    objectPosition: "50% 50%",
+    quality: 95,
+    priority: true,
+    sizes: "(min-width: 1280px) 38vw, (min-width: 1024px) 44vw, 100vw",
+  },
+  companyAbout: {
+    src: mediaFinal.companyAbout,
+    aspectRatio: "8 / 5",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1024px) 38vw, 100vw",
+  },
+  softwareEngineering: {
+    src: mediaFinal.softwareEngineering,
+    aspectRatio: "8 / 5",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1280px) 72rem, (min-width: 1024px) 80vw, 100vw",
+  },
+  artificialIntelligence: {
+    src: mediaFinal.artificialIntelligence,
+    aspectRatio: "8 / 5",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1024px) 34vw, 100vw",
+  },
+  cloudInfrastructure: {
+    src: mediaFinal.cloudInfrastructure,
+    aspectRatio: "8 / 5",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1024px) 36vw, 100vw",
+  },
+  cybersecurity: {
+    src: mediaFinal.cybersecurity,
+    aspectRatio: "8 / 5",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1024px) 34vw, 100vw",
+  },
+  dataAnalytics: {
+    src: mediaFinal.dataAnalytics,
+    aspectRatio: "8 / 5",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1024px) 36vw, 100vw",
+  },
+  research: {
+    src: mediaFinal.researchEnvironment,
+    aspectRatio: "4 / 3",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1024px) 34vw, 100vw",
+  },
+  academyHero: {
+    src: mediaFinal.academyHero,
+    aspectRatio: "4 / 3",
+    objectPosition: "center center",
+    quality: 90,
+    priority: true,
+    sizes: "(min-width: 1280px) 38vw, (min-width: 1024px) 42vw, 100vw",
+  },
+  appliedLearning: {
+    src: mediaFinal.academyAppliedProjects,
+    aspectRatio: "8 / 5",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1024px) 32vw, 100vw",
+  },
+  projectTypes: {
+    src: mediaFinal.academyAppliedProjects,
+    aspectRatio: "8 / 5",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1024px) 32vw, 100vw",
+  },
+  workplaceReadiness: {
+    src: mediaFinal.workplaceReadiness,
+    aspectRatio: "8 / 5",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1024px) 34vw, 100vw",
+  },
+  mentorship: {
+    src: mediaFinal.careerMentorship,
+    aspectRatio: "4 / 3",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1024px) 36vw, 100vw",
+  },
+  careerServices: {
+    src: mediaFinal.careerMentorship,
+    aspectRatio: "4 / 3",
+    objectPosition: "center center",
+    quality: 90,
+    sizes: "(min-width: 1024px) 32vw, 100vw",
+  },
+} as const satisfies Record<string, MediaSpec>;
+
+export type CapabilityMediaId =
+  | "artificialIntelligence"
+  | "softwareEngineering"
+  | "cloudInfrastructure"
+  | "cybersecurity"
+  | "dataAnalytics";
+
+export const capabilityMedia: Record<
+  CapabilityMediaId,
+  MediaSpec & { placement: "aside" | "band" | "flip" }
+> = {
+  artificialIntelligence: {
+    ...mediaRegistry.artificialIntelligence,
+    placement: "aside",
+  },
+  softwareEngineering: {
+    ...mediaRegistry.softwareEngineering,
+    placement: "band",
+  },
+  cloudInfrastructure: {
+    ...mediaRegistry.cloudInfrastructure,
+    placement: "flip",
+  },
+  cybersecurity: {
+    ...mediaRegistry.cybersecurity,
+    placement: "aside",
+  },
+  dataAnalytics: {
+    ...mediaRegistry.dataAnalytics,
+    placement: "flip",
+  },
+};
+
 export type ThemeMode = "light" | "dark";
 
-export function resolveNovaSceneSrc(
-  scene: NovaScene,
-  theme: ThemeMode,
-): { preview: string; full: string; fallback: string } {
-  const entry = brandAssets.nova.scenes[scene];
-  if (entry.kind === "pair") {
-    const src = theme === "dark" ? entry.dark : entry.light;
-    return {
-      preview: src,
-      full: src,
-      fallback:
-        theme === "dark"
-          ? brandAssets.nova.legacy.dark
-          : brandAssets.nova.legacy.light,
-    };
-  }
-  return {
-    preview: entry.src,
-    full: entry.src,
-    fallback:
-      theme === "dark"
-        ? brandAssets.nova.legacy.dark
-        : brandAssets.nova.legacy.light,
-  };
+export function resolveAetherLogoSrc(theme: ThemeMode): string {
+  return theme === "dark"
+    ? brandAssets.aether.symbol.dark
+    : brandAssets.aether.symbol.light;
 }

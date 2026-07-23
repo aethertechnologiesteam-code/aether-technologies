@@ -1,8 +1,19 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { submitForm } from "@/lib/forms/service";
 
 describe("forms service", () => {
-  it("returns NOT_CONFIGURED when backend is disabled", async () => {
+  afterEach(() => {
+    vi.restoreAllMocks();
+  });
+
+  it("preserves the server's honest unconfigured state", async () => {
+    vi.spyOn(globalThis, "fetch").mockResolvedValue(
+      Response.json(
+        { ok: false, code: "NOT_CONFIGURED" },
+        { status: 503 },
+      ),
+    );
+
     const result = await submitForm("contact", {
       name: "Test",
       email: "test@example.com",

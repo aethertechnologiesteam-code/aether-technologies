@@ -1,0 +1,494 @@
+[
+  {
+    "locale": "en",
+    "theme": "light",
+    "pages": {
+      "research": {
+        "hasPhotoClass": true,
+        "imgSrc": "/_next/image?url=%2Fmedia%2Fcorporate%2Faether-research-environment-card.jpg&w=1920&q=90",
+        "naturalWidth": 489,
+        "complete": true,
+        "placeholder": false,
+        "caption": false,
+        "overlayCover": false,
+        "finalSrc": "/media/corporate/aether-research-environment-card.jpg"
+      },
+      "academy": {
+        "slotCount": 5,
+        "slots": [
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-hero-card.jpg&w=1920&q=90",
+            "naturalWidth": 547,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-hero-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-career-mentorship-card.jpg&w=1920&q=90",
+            "naturalWidth": 518,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-career-mentorship-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-workplace-readiness-card.jpg&w=1920&q=90",
+            "naturalWidth": 489,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-workplace-readiness-card.jpg"
+          }
+        ],
+        "hero": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-hero-card.jpg&w=1920&q=90",
+          "naturalWidth": 547,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-academy-hero-card.jpg"
+        },
+        "applied": [
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          }
+        ],
+        "mentorship": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-career-mentorship-card.jpg&w=1920&q=90",
+          "naturalWidth": 518,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-academy-career-mentorship-card.jpg"
+        },
+        "readiness": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-workplace-readiness-card.jpg&w=1920&q=90",
+          "naturalWidth": 489,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-workplace-readiness-card.jpg"
+        }
+      }
+    }
+  },
+  {
+    "locale": "ar",
+    "theme": "light",
+    "pages": {
+      "research": {
+        "hasPhotoClass": true,
+        "imgSrc": "/_next/image?url=%2Fmedia%2Fcorporate%2Faether-research-environment-card.jpg&w=1920&q=90",
+        "naturalWidth": 489,
+        "complete": true,
+        "placeholder": false,
+        "caption": false,
+        "overlayCover": false,
+        "finalSrc": "/media/corporate/aether-research-environment-card.jpg"
+      },
+      "academy": {
+        "slotCount": 5,
+        "slots": [
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-hero-card.jpg&w=1920&q=90",
+            "naturalWidth": 547,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-hero-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-career-mentorship-card.jpg&w=1920&q=90",
+            "naturalWidth": 518,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-career-mentorship-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-workplace-readiness-card.jpg&w=1920&q=90",
+            "naturalWidth": 489,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-workplace-readiness-card.jpg"
+          }
+        ],
+        "hero": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-hero-card.jpg&w=1920&q=90",
+          "naturalWidth": 547,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-academy-hero-card.jpg"
+        },
+        "applied": [
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          }
+        ],
+        "mentorship": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-career-mentorship-card.jpg&w=1920&q=90",
+          "naturalWidth": 518,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-academy-career-mentorship-card.jpg"
+        },
+        "readiness": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-workplace-readiness-card.jpg&w=1920&q=90",
+          "naturalWidth": 489,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-workplace-readiness-card.jpg"
+        }
+      }
+    }
+  },
+  {
+    "locale": "he",
+    "theme": "light",
+    "pages": {
+      "research": {
+        "hasPhotoClass": true,
+        "imgSrc": "/_next/image?url=%2Fmedia%2Fcorporate%2Faether-research-environment-card.jpg&w=1920&q=90",
+        "naturalWidth": 489,
+        "complete": true,
+        "placeholder": false,
+        "caption": false,
+        "overlayCover": false,
+        "finalSrc": "/media/corporate/aether-research-environment-card.jpg"
+      },
+      "academy": {
+        "slotCount": 5,
+        "slots": [
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-hero-card.jpg&w=1920&q=90",
+            "naturalWidth": 547,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-hero-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-career-mentorship-card.jpg&w=1920&q=90",
+            "naturalWidth": 518,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-career-mentorship-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-workplace-readiness-card.jpg&w=1920&q=90",
+            "naturalWidth": 489,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-workplace-readiness-card.jpg"
+          }
+        ],
+        "hero": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-hero-card.jpg&w=1920&q=90",
+          "naturalWidth": 547,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-academy-hero-card.jpg"
+        },
+        "applied": [
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          }
+        ],
+        "mentorship": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-career-mentorship-card.jpg&w=1920&q=90",
+          "naturalWidth": 518,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-academy-career-mentorship-card.jpg"
+        },
+        "readiness": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-workplace-readiness-card.jpg&w=1920&q=90",
+          "naturalWidth": 489,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-workplace-readiness-card.jpg"
+        }
+      }
+    }
+  },
+  {
+    "locale": "en",
+    "theme": "dark",
+    "pages": {
+      "research": {
+        "hasPhotoClass": true,
+        "imgSrc": "/_next/image?url=%2Fmedia%2Fcorporate%2Faether-research-environment-card.jpg&w=1920&q=90",
+        "naturalWidth": 489,
+        "complete": true,
+        "placeholder": false,
+        "caption": false,
+        "overlayCover": false,
+        "finalSrc": "/media/corporate/aether-research-environment-card.jpg"
+      },
+      "academy": {
+        "slotCount": 5,
+        "slots": [
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-hero-card.jpg&w=1920&q=90",
+            "naturalWidth": 547,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-hero-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-career-mentorship-card.jpg&w=1920&q=90",
+            "naturalWidth": 518,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-career-mentorship-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-workplace-readiness-card.jpg&w=1920&q=90",
+            "naturalWidth": 489,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-workplace-readiness-card.jpg"
+          }
+        ],
+        "hero": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-hero-card.jpg&w=1920&q=90",
+          "naturalWidth": 547,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-academy-hero-card.jpg"
+        },
+        "applied": [
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          },
+          {
+            "hasPhotoClass": true,
+            "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-applied-project-card.jpg&w=1920&q=90",
+            "naturalWidth": 460,
+            "complete": true,
+            "placeholder": false,
+            "caption": false,
+            "overlayCover": false,
+            "finalSrc": "/media/academy/aether-academy-applied-project-card.jpg"
+          }
+        ],
+        "mentorship": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-academy-career-mentorship-card.jpg&w=1920&q=90",
+          "naturalWidth": 518,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-academy-career-mentorship-card.jpg"
+        },
+        "readiness": {
+          "hasPhotoClass": true,
+          "imgSrc": "/_next/image?url=%2Fmedia%2Facademy%2Faether-workplace-readiness-card.jpg&w=1920&q=90",
+          "naturalWidth": 489,
+          "complete": true,
+          "placeholder": false,
+          "caption": false,
+          "overlayCover": false,
+          "finalSrc": "/media/academy/aether-workplace-readiness-card.jpg"
+        }
+      }
+    }
+  }
+]

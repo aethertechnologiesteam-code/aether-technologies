@@ -1,0 +1,12 @@
+{
+  "previousCardWidth": 677,
+  "previousCardHeight": 745,
+  "newCardWidth": 609,
+  "newCardHeight": 745,
+  "widthReductionPct": 10,
+  "objectPosition": "70% 50%",
+  "transform": "none",
+  "objectFit": "cover",
+  "visualColumnWidth": 677,
+  "src": "http://localhost:3000/_next/image?url=%2Fmedia%2Ffinal%2F01-corporate-hero-card.jpg&w=1600&q=95"
+}

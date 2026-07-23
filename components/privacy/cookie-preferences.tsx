@@ -239,7 +239,7 @@ export function CookiePreferences({
         </ul>
 
         <p className="mt-4 text-[length:var(--text-caption)] text-[var(--text-muted)]">
-          <Link href="/cookie-policy" className="underline underline-offset-2">
+          <Link href="/cookies" className="underline underline-offset-2">
             {t("cookiePolicy")}
           </Link>
           {" · "}

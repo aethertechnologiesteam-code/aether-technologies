@@ -5,7 +5,7 @@ import { locales } from "@/lib/i18n/config";
 
 describe("locale switcher", () => {
   it("exposes active locales from i18n config", () => {
-    expect([...locales]).toEqual(["en", "ar", "he", "fr"]);
+    expect([...locales]).toEqual(["en", "ar", "he"]);
   });
 
   it("uses pathname-preserving router.replace with locale option", () => {

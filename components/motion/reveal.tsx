@@ -1,7 +1,13 @@
 "use client";
 
-import { motion, useReducedMotion, type HTMLMotionProps } from "framer-motion";
-import type { ReactNode } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+  type HTMLAttributes,
+  type ReactNode,
+} from "react";
 import { cn } from "@/lib/utilities/cn";
 
 type RevealProps = {
@@ -10,36 +16,63 @@ type RevealProps = {
   delay?: number;
   y?: number;
   once?: boolean;
-} & Omit<HTMLMotionProps<"div">, "children">;
+} & Omit<HTMLAttributes<HTMLDivElement>, "children">;
 
+/**
+ * Subtle section reveal. Honors prefers-reduced-motion via CSS.
+ */
 export function Reveal({
   children,
   className,
   delay = 0,
-  y = 16,
+  y = 14,
   once = true,
   ...props
 }: RevealProps) {
-  const reduceMotion = useReducedMotion();
+  const ref = useRef<HTMLDivElement>(null);
+  const [visible, setVisible] = useState(false);
 
-  if (reduceMotion) {
-    return <div className={className}>{children}</div>;
-  }
+  useEffect(() => {
+    const node = ref.current;
+    if (!node) return;
+
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    if (reduceMotion) {
+      setVisible(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry?.isIntersecting) {
+          setVisible(true);
+          if (once) observer.disconnect();
+        } else if (!once) {
+          setVisible(false);
+        }
+      },
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.12 },
+    );
+
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [once]);
 
   return (
-    <motion.div
-      className={cn(className)}
-      initial={{ opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once, amount: 0.18, margin: "0px 0px -8% 0px" }}
-      transition={{
-        duration: 0.55,
-        delay,
-        ease: [0.22, 1, 0.36, 1],
-      }}
+    <div
+      ref={ref}
+      className={cn("reveal", visible && "reveal--visible", className)}
+      style={
+        {
+          "--reveal-delay": `${Math.max(0, delay)}s`,
+          "--reveal-y": `${y}px`,
+        } as CSSProperties
+      }
       {...props}
     >
       {children}
-    </motion.div>
+    </div>
   );
 }

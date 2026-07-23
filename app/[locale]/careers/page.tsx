@@ -1,15 +1,21 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { TalentNetworkForm } from "@/components/forms/talent-network-form";
-import { Reveal } from "@/components/motion/reveal";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
+import { EmptyState } from "@/components/ui/empty-state";
+import { PageHeader } from "@/components/ui/page-header";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { StatusPill } from "@/components/ui/status-pill";
-import { isLocale } from "@/lib/i18n/config";
+import {
+  careerFieldIds,
+  hiringStepIds,
+  jobs,
+} from "@/data/corporate";
 import { buildPageMetadata } from "@/lib/seo/metadata";
+import { breadcrumbSchema, JsonLd } from "@/lib/seo/structured-data";
 
 type PageProps = { params: Promise<{ locale: string }> };
+
+const cultureIds = ["craft", "collaboration", "learning", "responsibility"] as const;
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale } = await params;
@@ -17,56 +23,49 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return buildPageMetadata(locale, t("title"), t("description"), "/careers");
 }
 
-const disciplineKeys = [
-  "systems",
-  "intelligence",
-  "security",
-  "design",
-  "applications",
-  "product",
-] as const;
-
 export default async function CareersPage({ params }: PageProps) {
   const { locale } = await params;
-  if (isLocale(locale)) setRequestLocale(locale);
-  const t = await getTranslations("careers");
+  setRequestLocale(locale);
+  const t = await getTranslations("pages.careers");
+  const tCommon = await getTranslations("common");
+  const publishedJobs = jobs.filter((job) => job.published);
 
   return (
     <>
-      <section className="section">
-        <Container variant="editorial">
-          <Reveal>
-            <p className="eyebrow">{t("hero.eyebrow")}</p>
-            <h1 className="display-l mt-4">{t("hero.title")}</h1>
-            <p className="mt-4 text-[length:var(--text-body-lg)] text-[var(--text-secondary)]">
-              {t("hero.subtitle")}
-            </p>
-          </Reveal>
-        </Container>
-      </section>
+      <JsonLd
+        data={breadcrumbSchema(locale, [
+          { name: tCommon("home"), path: "" },
+          { name: t("title"), path: "/careers" },
+        ])}
+      />
+      <PageHeader
+        eyebrow={t("eyebrow")}
+        title={t("title")}
+        description={t("intro")}
+        actions={
+          <ButtonLink href="#open-opportunities">{t("viewOpenings")}</ButtonLink>
+        }
+      />
 
-      <section className="section-tight bg-[var(--bg-soft)]">
-        <Container variant="editorial">
-          <Reveal>
-            <SectionHeading title={t("intro.title")} description={t("intro.body")} />
-          </Reveal>
-        </Container>
-      </section>
-
-      <section className="section">
+      <section className="section" aria-labelledby="culture-title">
         <Container>
-          <Reveal>
-            <SectionHeading title={t("disciplines.title")} />
-            <p className="mt-2 form-hint">{t("status.planned")}</p>
-          </Reveal>
-          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {disciplineKeys.map((key) => (
-              <article key={key} className="capability-item">
-                <h3 className="font-[family-name:var(--font-display)] text-[length:var(--text-h3)] font-semibold">
-                  {t(`disciplines.items.${key}.title`)}
-                </h3>
+          <SectionHeading
+            eyebrow={t("culture.eyebrow")}
+            title={<span id="culture-title">{t("culture.title")}</span>}
+            description={t("culture.body")}
+          />
+          <div className="mt-12 grid border-y border-[var(--border-strong)] sm:grid-cols-2 lg:grid-cols-4">
+            {cultureIds.map((id, index) => (
+              <article
+                key={id}
+                className="border-b border-[var(--border-subtle)] py-7 sm:px-6 sm:odd:border-e lg:border-e lg:first:ps-0 lg:last:border-e-0 lg:last:pe-0"
+              >
+                <span className="text-[length:var(--text-caption)] text-[var(--text-muted)]">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <h3 className="mt-3 font-semibold">{t(`culture.items.${id}.title`)}</h3>
                 <p className="mt-2 text-[var(--text-secondary)]">
-                  {t(`disciplines.items.${key}.body`)}
+                  {t(`culture.items.${id}.body`)}
                 </p>
               </article>
             ))}
@@ -74,35 +73,122 @@ export default async function CareersPage({ params }: PageProps) {
         </Container>
       </section>
 
-      <section className="section-tight bg-[var(--bg-soft)]">
-        <Container variant="editorial">
-          <Reveal>
-            <SectionHeading title={t("openings.title")} description={t("openings.empty")} />
-            <StatusPill className="mt-4">{t("openings.status")}</StatusPill>
-          </Reveal>
+      <section className="section section-band" aria-labelledby="fields-title">
+        <Container>
+          <SectionHeading
+            eyebrow={t("fields.eyebrow")}
+            title={<span id="fields-title">{t("fields.title")}</span>}
+            description={t("fields.body")}
+          />
+          <ul className="mt-12 grid border-y border-[var(--border-subtle)] sm:grid-cols-2 lg:grid-cols-3">
+            {careerFieldIds.map((id) => (
+              <li
+                key={id}
+                className="border-b border-[var(--border-subtle)] py-5 font-semibold sm:px-5 sm:odd:border-e lg:border-e lg:[&:nth-child(3n)]:border-e-0"
+              >
+                {t(`fields.items.${id}`)}
+              </li>
+            ))}
+          </ul>
         </Container>
       </section>
 
-      <section id="talent" className="section scroll-mt-28">
-        <Container variant="editorial">
-          <Reveal>
-            <SectionHeading title={t("form.title")} />
-            <StatusPill className="mt-4">{t("openings.networkLabel")}</StatusPill>
-            <div className="mt-8">
-              <TalentNetworkForm />
-            </div>
-          </Reveal>
+      <section className="section" aria-labelledby="hiring-title">
+        <Container>
+          <SectionHeading
+            eyebrow={t("hiring.eyebrow")}
+            title={<span id="hiring-title">{t("hiring.title")}</span>}
+            description={t("hiring.body")}
+          />
+          <ol className="mt-12 grid gap-px bg-[var(--border-strong)] md:grid-cols-5">
+            {hiringStepIds.map((id, index) => (
+              <li key={id} className="bg-[var(--background-primary)] p-6">
+                <span className="text-[length:var(--text-caption)] text-[var(--text-muted)]">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <h3 className="mt-3 font-semibold">{t(`hiring.items.${id}.title`)}</h3>
+                <p className="mt-2 text-[length:var(--text-small)] text-[var(--text-secondary)]">
+                  {t(`hiring.items.${id}.body`)}
+                </p>
+              </li>
+            ))}
+          </ol>
         </Container>
       </section>
 
-      <section className="section-tight bg-[var(--bg-soft)]">
-        <Container variant="editorial">
-          <Reveal>
-            <SectionHeading title={t("note.title")} description={t("note.body")} />
-            <div className="mt-8">
-              <ButtonLink href="/contact">{t("openings.cta")}</ButtonLink>
-            </div>
-          </Reveal>
+      <section className="section section-band" aria-labelledby="early-careers-title">
+        <Container>
+          <SectionHeading
+            eyebrow={t("earlyCareers.eyebrow")}
+            title={<span id="early-careers-title">{t("earlyCareers.title")}</span>}
+            description={t("earlyCareers.body")}
+          />
+          <div className="mt-10 grid gap-10 md:grid-cols-2">
+            <article className="border-t border-[var(--border-strong)] pt-6">
+              <h3 className="text-[length:var(--text-h3)] font-semibold">
+                {t("earlyCareers.internships.title")}
+              </h3>
+              <p className="mt-3 text-[var(--text-secondary)]">
+                {t("earlyCareers.internships.body")}
+              </p>
+            </article>
+            <article className="border-t border-[var(--border-strong)] pt-6">
+              <h3 className="text-[length:var(--text-h3)] font-semibold">
+                {t("earlyCareers.graduates.title")}
+              </h3>
+              <p className="mt-3 text-[var(--text-secondary)]">
+                {t("earlyCareers.graduates.body")}
+              </p>
+            </article>
+          </div>
+        </Container>
+      </section>
+
+      <section
+        id="open-opportunities"
+        className="section scroll-mt-24"
+        aria-labelledby="openings-title"
+      >
+        <Container>
+          <SectionHeading
+            eyebrow={t("openings.eyebrow")}
+            title={<span id="openings-title">{t("openings.title")}</span>}
+            description={t("openings.body")}
+          />
+          <div className="mt-10">
+            {publishedJobs.length === 0 ? (
+              <EmptyState
+                title={t("openings.emptyTitle")}
+                description={t("openings.emptyBody")}
+              />
+            ) : null}
+          </div>
+        </Container>
+      </section>
+
+      <section className="section-tight border-y border-[var(--border-subtle)]">
+        <Container>
+          <div className="grid gap-8 md:grid-cols-2">
+            <article>
+              <h2 className="text-[length:var(--text-h3)] font-semibold">
+                {t("equalOpportunity.title")}
+              </h2>
+              <p className="mt-3 text-[var(--text-secondary)]">
+                {t("equalOpportunity.body")}
+              </p>
+            </article>
+            <article>
+              <h2 className="text-[length:var(--text-h3)] font-semibold">
+                {t("candidatePrivacy.title")}
+              </h2>
+              <p className="mt-3 text-[var(--text-secondary)]">
+                {t("candidatePrivacy.body")}
+              </p>
+              <ButtonLink href="/candidate-privacy" variant="secondary" className="mt-5">
+                {t("candidatePrivacy.cta")}
+              </ButtonLink>
+            </article>
+          </div>
         </Container>
       </section>
     </>

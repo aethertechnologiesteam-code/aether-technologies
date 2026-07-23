@@ -1,34 +1,63 @@
-# Route Map
+# Route status
 
-All marketing routes are locale-prefixed: `/{locale}/...`  
-Locales: `en` | `ar` | `he` | `de` | `fr` | `es`  
-Default locale: `en`
+All public routes are locale-prefixed with `/en`, `/ar`, or `/he`.
 
-| Path | Purpose |
-|------|---------|
-| `/` | Corporate homepage |
-| `/about` | About Aether Technologies |
-| `/nova-ai-os` | NOVA AI OS product narrative |
-| `/technology` | Platform architecture |
-| `/security` | Security, privacy, trust |
-| `/developers` | Developer platform |
-| `/enterprise` | Enterprise administration direction |
-| `/research` | Research direction & principles |
-| `/applications` | Built-in application suite directory |
-| `/workflows` | Cross-application workflow stories |
-| `/roadmap` | Phased roadmap + product-status honesty |
-| `/careers` | Disciplines & future opportunities |
-| `/contact` | Enquiry entry points |
-| `/sign-in` | Sign-in UI (frontend validation only) |
-| `/sign-up` | Sign-up UI (frontend validation only) |
-| `/press` | Press summary & asset pointers |
-| `/legal/privacy` | Privacy draft placeholder |
-| `/legal/terms` | Terms draft placeholder |
-| `/legal/cookies` | Cookie & preference information |
-| `/404` | Custom not-found |
+## Phase 2 corporate routes
 
-## Navigation taxonomy
+- `/` — complete corporate homepage
+- `/what-we-do` — corporate capability overview
+- `/artificial-intelligence`
+- `/software-engineering`
+- `/cloud-infrastructure`
+- `/cybersecurity`
+- `/data-analytics`
+- `/enterprise-technology`
+- `/developer-platforms`
+- `/industries`
+- `/research`
+- `/company`
+- `/careers` — careers overview with honest vacancy state
+- `/insights` — filterable insights library with an honest publication state
+- `/insights/[slug]` — registry-driven article template for reviewed publications
+- `/contact` — validated contact page with an honest unconfigured delivery state
+- `/privacy`, `/terms`, `/cookies`, `/accessibility` — review-required corporate templates
+- `/candidate-privacy`
+- `/academy/applicant-privacy` — legal-only route required before Academy applications
+- localized `not-found` — locale-aware 404
 
-**Products:** NOVA AI OS, Applications, Enterprise, Developer Platform  
-**Technology:** Intelligence Fabric, Platform Architecture, Security and Trust, Compatibility Direction  
-**Company:** About, Research, Roadmap, Careers, Contact
+The article route only generates pages for entries explicitly added to the published article registry. There are no development samples in the production registry.
+
+## Redirected legacy routes
+
+- `/capabilities` → `/what-we-do`
+- `/innovation` → `/research`
+- `/newsroom` and `/press` → `/insights`
+- `/security` and `/security-reporting` → `/cybersecurity`
+- `/responsibility` and `/sustainability` → `/company#principles`
+- `/responsible-ai` → `/artificial-intelligence`
+- `/about` → `/company`
+- `/cookie-policy` and `/legal/cookies` → `/cookies`
+- `/legal/privacy` → `/privacy`
+- `/legal/terms` → `/terms`
+
+## Phase 3 Aether Academy routes
+
+- `/academy` — public Academy homepage
+- `/academy/find-your-path` — local, rule-based pathway guidance
+- `/academy/programs` and `/academy/programs/[slug]`
+- `/academy/learning-paths`
+- `/academy/schools` and `/academy/schools/[slug]`
+- Audience routes for school students and graduates, university students and graduates, professionals, career changers, Aether employees, and organizations
+- `/academy/internships`
+- `/academy/employee-development`
+- `/academy/professional-training`
+- `/academy/enterprise-training`
+- `/academy/career-services`
+- `/academy/admissions`
+- `/academy/scholarships`
+- `/academy/student-projects`
+- `/academy/faq`
+- `/academy/apply`
+- `/academy/applicant-privacy`
+
+Program and school detail routes are generated from typed registries. Application delivery, projects, scholarships, cohorts, dates, prices, and physical locations remain unavailable until authentic data and approved infrastructure are configured.

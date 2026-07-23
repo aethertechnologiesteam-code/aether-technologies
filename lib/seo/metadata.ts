@@ -16,9 +16,12 @@ export function buildPageMetadata(
   const path = normalizePath(pathname);
   const url = absoluteUrl(`/${locale}${path}`);
 
-  const languages = Object.fromEntries(
-    locales.map((l) => [l, absoluteUrl(`/${l}${path}`)]),
-  );
+  const languages = {
+    ...Object.fromEntries(
+      locales.map((l) => [l, absoluteUrl(`/${l}${path}`)]),
+    ),
+    "x-default": absoluteUrl(`/en${path}`),
+  };
 
   return {
     title,

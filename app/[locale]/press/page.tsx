@@ -4,5 +4,5 @@ type PageProps = { params: Promise<{ locale: string }> };
 
 export default async function PressRedirectPage({ params }: PageProps) {
   const { locale } = await params;
-  redirect({ href: "/newsroom", locale });
+  redirect({ href: "/insights", locale });
 }

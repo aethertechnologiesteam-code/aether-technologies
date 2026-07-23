@@ -1,33 +1,17 @@
-# Brand Hierarchy
+# Brand hierarchy
 
-## Structure
+## Parent organization
 
-```
-Aether Technologies          ← Parent company (corporate identity)
- └── NOVA AI OS              ← Flagship product (concept platform)
-      ├── Applications
-      ├── Developer platform
-      └── Enterprise direction
-```
+**AETHER TECHNOLOGIES** is the legal brand name and remains in English in every locale. The official symbol is always paired with accessible HTML wordmark text where the full identity is needed.
 
-## Rules
+## Corporate website
 
-1. **Corporate surfaces** lead with the Aether symbol and “Aether Technologies” wordmark.
-2. **Product surfaces** may lead with the NOVA four-point icon and product name, but the global header always retains Aether.
-3. Never present the corporate site as if the entire company *is* NOVA.
-4. Supporting line for corporate contexts: “The company behind NOVA AI OS.”
-5. Product tagline: “Intelligent. Adaptive. Limitless.”
-6. Corporate message: “Building intelligent systems for the next era of computing.”
+The corporate website explains the organization, its technology capabilities, research direction, careers, and contact channels. Artificial intelligence is presented as one engineering discipline rather than the entire identity.
 
-## Visual ownership
+## Aether Academy
 
-| Element | Owner | Where used |
-|---------|-------|------------|
-| Ribbon “A” mark | Aether | Nav, footer, corporate heroes, about |
-| Four-point star in squircle | NOVA | Product pages, app suite, assistant contexts |
-| Pearl / navy ribbon fields | Shared language | Theme-paired backgrounds |
-| Concept desktop mockups | NOVA | Product storytelling only |
+**Aether Academy** is a workforce development and education division of Aether Technologies. It uses the same symbol, typography, navigation conventions, accessibility standards, and core design tokens. Academy content may use warmer supporting surfaces, but it must not appear to be an unrelated institution or imply accreditation, admission, internship placement, or employment guarantees.
 
-## Tone
+## Future divisions
 
-Calm, premium, technically precise, editorial. No neon cyberpunk, no unverified supremacy claims, no fake OS demos presented as shipping software.
+Future Products and portal experiences are reserved architectural concepts. They must not appear in public navigation until complete, secured, and approved for publication.

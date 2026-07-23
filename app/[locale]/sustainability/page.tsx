@@ -1,35 +1,8 @@
-import type { Metadata } from "next";
-import { getTranslations, setRequestLocale } from "next-intl/server";
-import { StubPage } from "@/components/ui/stub-page";
-import { isLocale } from "@/lib/i18n/config";
-import { buildPageMetadata } from "@/lib/seo/metadata";
+import { redirect } from "@/lib/i18n/navigation";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
-export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+export default async function SustainabilityRedirectPage({ params }: PageProps) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "meta.sustainability" });
-  return buildPageMetadata(locale, t("title"), t("description"), "/sustainability");
-}
-
-export default async function SustainabilityPage({ params }: PageProps) {
-  const { locale } = await params;
-  if (isLocale(locale)) setRequestLocale(locale);
-  const t = await getTranslations("stubs.sustainability");
-  const shared = await getTranslations("stubs.shared");
-
-  return (
-    <StubPage
-      eyebrow={shared("eyebrow")}
-      title={t("title")}
-      body={t("body")}
-      status={t("status")}
-      nextTitle={shared("nextTitle")}
-      nextBody={shared("nextBody")}
-      links={[
-        { href: "/research", label: t("cta.research") },
-        { href: "/about", label: t("cta.about") },
-      ]}
-    />
-  );
+  redirect({ href: "/company#principles", locale });
 }

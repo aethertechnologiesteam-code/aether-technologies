@@ -3,7 +3,7 @@
  * Every active locale must have complete, professional translations — never expose
  * incomplete locales in the language selector.
  */
-export const locales = ["en", "ar", "he", "fr"] as const;
+export const locales = ["en", "ar", "he"] as const;
 
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "en";
@@ -16,6 +16,7 @@ export const fullyTranslatedLocales: readonly Locale[] = locales;
  * Not routed and not shown in the UI until translations are complete.
  */
 export const plannedLocales = [
+  "fr",
   "es",
   "de",
   "it",
@@ -30,7 +31,6 @@ export const localeNames: Record<Locale, string> = {
   en: "English",
   ar: "العربية",
   he: "עברית",
-  fr: "Français",
 };
 
 export const rtlLocales: Locale[] = ["ar", "he"];

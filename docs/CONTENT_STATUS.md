@@ -1,47 +1,24 @@
-# Content Status
+# Content status
 
-## Product status (site-wide)
+## Approved foundation
 
-NOVA AI OS is presented as a **concept platform / product vision** described in an internal blueprint.  
-It is **not** claimed as:
+- Corporate name: Aether Technologies
+- Positioning: secure software, intelligent systems, digital infrastructure, applied research, and workforce development
+- Active website languages: English, Arabic, and Hebrew
+- Aether Academy relationship: a workforce development and education division of Aether Technologies
+- Academy program families, schools, levels, learning paths, assessment areas, and admissions states are approved as planning and guidance structures, not active cohort announcements
 
-- Commercially available or generally released
-- Security-certified
-- Universally Windows-compatible
-- Price-final or hardware-final
-- Backed by invented customers, offices, investors, or partnerships
+## Publication controls
 
-Preferred labels in UI copy: *In development*, *Concept platform*, *Product vision*, *Developer preview planned*, *Proposed architecture*, *Join updates*.
+The repository does not contain approved factual data for clients, partners, offices, leadership, certifications, awards, company metrics, articles, job openings, Academy cohorts, scholarships, student projects, tuition, or outcomes.
 
-## Provided facts (usable)
+Components must hide these collections or show a professional unavailable state until authentic, approved data is configured. Educational and employment copy must remain conditional and must never promise admission, internship placement, certification status, or employment.
 
-- Corporate brand: Aether Technologies
-- Flagship product: NOVA AI OS
-- Tagline: Intelligent. Adaptive. Limitless.
-- Corporate message: Building intelligent systems for the next era of computing.
-- Supporting: The company behind NOVA AI OS.
-- Product definition, principles, architecture concepts, app suite map, workflows, developer/enterprise direction, and illustrative roadmap from the blueprint PDF.
+## Review requirements
 
-## Missing / placeholder (do not invent)
-
-| Item | Status |
-|------|--------|
-| Founding date / founders | Placeholder |
-| Headquarters / offices | Placeholder |
-| Headcount | Not published |
-| Funding / investors | Not published |
-| Customers / partners | Not published |
-| Pricing | Not published |
-| Final legal entity details | Placeholder |
-| Live social accounts | Omitted until provided |
-| Production vector logo files | Temporary raster marks; vector delivery required |
-| Auth backend | Mock interface only — see `AUTH_INTEGRATION.md` |
-| Form submission backend | Adapter/TODO — no fake success without service |
-| Certified security claims | Not claimed |
-
-## Translation status
-
-| Locale | Status |
-|--------|--------|
-| `en` | Source of truth (656 leaf keys) |
-| `ar`, `he`, `de`, `fr`, `es` | Full key-parity catalogs shipped; product names kept in English; verify with `npm run verify:i18n` |
+- Legal templates require jurisdiction-specific legal review.
+- Arabic and Hebrew require final native editorial review before production launch.
+- Contact and application forms require a secure production backend before submissions may report success.
+- Academy application file uploads remain disabled until approved secure storage, malware scanning, retention, and deletion controls exist.
+- Academy recommendations are local, rule-based, informational guidance and do not constitute admission or a readiness assessment.
+- Social links remain omitted until official URLs are provided.

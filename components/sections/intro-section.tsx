@@ -2,52 +2,44 @@ import { getTranslations } from "next-intl/server";
 import { Reveal } from "@/components/motion/reveal";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { brandRichTags } from "@/lib/i18n/brand";
 
-const principleKeys = [
-  "intelligent",
-  "connected",
-  "secure",
-  "humanCentered",
-] as const;
+const pointKeys = ["scope", "purpose", "approach"] as const;
 
 export async function IntroSection() {
   const t = await getTranslations("home.intro");
 
   return (
     <section
-      className="section post-hero-section relative"
+      className="section relative border-b border-[var(--border-subtle)]"
       aria-labelledby="intro-title"
     >
-      <Container variant="editorial">
-        <Reveal>
-          <SectionHeading
-            eyebrow={t("eyebrow")}
-            title={<span id="intro-title">{t("title")}</span>}
-            description={t("body")}
-          />
-        </Reveal>
-        <ol className="mt-12 divide-y divide-[var(--border)]">
-          {principleKeys.map((key, index) => (
-            <Reveal key={key} delay={index * 0.05}>
-              <li className="grid grid-cols-[auto_1fr] gap-x-6 py-7">
-                <span
-                  aria-hidden="true"
-                  className="font-[family-name:var(--font-mono)] pt-0.5 text-[length:var(--text-caption)] text-[var(--text-muted)]"
-                >
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <div>
-                  <p className="font-[family-name:var(--font-display)] text-[clamp(1.15rem,2vw,1.45rem)] tracking-[-0.02em] text-[var(--text)]">
-                    {t(`items.${key}.title`)}
-                  </p>
-                  <p className="mt-2 max-w-[36rem] text-[length:var(--text-body)] secondary">
-                    {t(`items.${key}.body`)}
-                  </p>
-                </div>
-              </li>
-            </Reveal>
-          ))}
-        </ol>
+      <Container>
+        <div className="grid gap-12 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-20">
+          <Reveal>
+            <SectionHeading
+              eyebrow={t("eyebrow")}
+              title={<span id="intro-title">{t("title")}</span>}
+              description={t.rich("body", brandRichTags)}
+            />
+            <p className="pull-statement mt-10">{t("pull")}</p>
+          </Reveal>
+          <dl className="divide-y divide-[var(--border-subtle)] border-y border-[var(--border-subtle)]">
+            {pointKeys.map((key) => (
+              <div
+                key={key}
+                className="grid gap-2 py-6 sm:grid-cols-[8.5rem_1fr] sm:gap-8"
+              >
+                <dt className="text-[length:var(--text-small)] font-semibold text-[var(--text-primary)]">
+                  {t(`items.${key}.title`)}
+                </dt>
+                <dd className="m-0 max-w-[36rem] text-[var(--text-secondary)]">
+                  {t(`items.${key}.body`)}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
       </Container>
     </section>
   );

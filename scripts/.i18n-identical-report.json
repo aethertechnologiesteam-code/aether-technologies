@@ -1,5 +1,18 @@
 {
-  "fr": [
-    "novaPage.pillars.title"
+  "he": [
+    "meta.academy.findYourPath.title",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.web",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.applications",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.mobile",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.apis",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.databases",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.quality",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.digitalFoundations",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.software",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.data",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.security",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.cloud",
+    "academy.findYourPath.results.values.indicativeTrack.softwareEngineering.cybersecurity",
+    "academy.studentProjects.card.attribution"
   ]
 }

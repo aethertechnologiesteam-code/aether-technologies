@@ -5,11 +5,15 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 import type { ReactNode } from "react";
 import { SiteFooter } from "@/components/footer/site-footer";
 import { SiteHeader } from "@/components/navigation/site-header";
-import { CookieBanner } from "@/components/privacy/cookie-banner";
 import { ThemeColorMeta } from "@/components/theme/theme-color-meta";
 import { ThemeProvider } from "@/components/theme/theme-provider";
 import { ThemeScript } from "@/components/theme/theme-script";
 import { isLocale, isRtl, locales, type Locale } from "@/lib/i18n/config";
+import {
+  JsonLd,
+  organizationSchema,
+  websiteSchema,
+} from "@/lib/seo/structured-data";
 import { absoluteUrl } from "@/lib/utilities/cn";
 import "../globals.css";
 
@@ -95,13 +99,13 @@ export default async function LocaleLayout({
         <ThemeProvider>
           <ThemeColorMeta />
           <NextIntlClientProvider messages={messages}>
+            <JsonLd data={[organizationSchema(), websiteSchema()]} />
             <a href="#main-content" className="skip-link">
               {t("skipToContent")}
             </a>
             <SiteHeader />
             <main id="main-content">{children}</main>
             <SiteFooter />
-            <CookieBanner />
           </NextIntlClientProvider>
         </ThemeProvider>
       </body>

@@ -3,8 +3,8 @@
 import { useTheme } from "next-themes";
 import { useEffect } from "react";
 
-const LIGHT = "#f7f9fc";
-const DARK = "#040912";
+const LIGHT = "#fafaf8";
+const DARK = "#14171b";
 
 export function ThemeColorMeta() {
   const { resolvedTheme } = useTheme();

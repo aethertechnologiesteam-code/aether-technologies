@@ -18,7 +18,12 @@ import {
 import { ThemeToggle } from "@/components/theme/theme-toggle";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Container } from "@/components/ui/container";
-import { primaryNav, type MegaMenuGroup } from "@/data/navigation";
+import {
+  isMegaMenuGroup,
+  primaryNav,
+  type MegaMenuGroup,
+  type PrimaryNavItem,
+} from "@/data/navigation";
 import { Link } from "@/lib/i18n/navigation";
 import { cn } from "@/lib/utilities/cn";
 
@@ -40,6 +45,7 @@ export function SiteHeader() {
   const { open: searchOpen, openSearch, closeSearch } = useSearchOverlay();
   const mobileSheetId = useId();
   const mobileCloseRef = useRef<HTMLButtonElement>(null);
+  const mobileOpenRef = useRef<HTMLButtonElement>(null);
   const mobilePanelRef = useRef<HTMLDivElement>(null);
   const menuButtonRefs = useRef<Record<string, HTMLButtonElement | null>>({});
 
@@ -63,6 +69,7 @@ export function SiteHeader() {
       if (event.key === "Escape") {
         setMobileOpen(false);
         setMobileExpanded(null);
+        requestAnimationFrame(() => mobileOpenRef.current?.focus());
       }
     }
 
@@ -151,6 +158,7 @@ export function SiteHeader() {
   function closeMobile() {
     setMobileOpen(false);
     setMobileExpanded(null);
+    requestAnimationFrame(() => mobileOpenRef.current?.focus());
   }
 
   function megaGridClass(columnCount: number) {
@@ -172,7 +180,7 @@ export function SiteHeader() {
         role="region"
         aria-label={tNav(navKey(group.labelKey))}
         className={cn(
-          "mega-panel mega-panel-center absolute top-[calc(100%+0.45rem)] z-50 w-[min(64rem,calc(100vw-2rem))] rounded-[var(--radius-lg)] p-4 sm:p-5",
+          "mega-panel mega-panel-center absolute top-[calc(100%+0.45rem)] z-50 w-[min(42rem,calc(100vw-2rem))] rounded-[var(--radius-md)] p-4 sm:p-5",
         )}
       >
         <div
@@ -217,10 +225,10 @@ export function SiteHeader() {
     <>
       <header
         className={cn(
-          "sticky top-0 z-40 transition-[background,border-color,backdrop-filter,height,box-shadow] duration-[var(--motion-standard)] ease-[var(--ease-standard)]",
+          "sticky top-0 z-40 transition-[background,border-color] duration-[var(--motion-standard)] ease-[var(--ease-standard)]",
           scrolled
-            ? "border-b border-[var(--glass-border)] bg-[color-mix(in_oklab,var(--bg)_92%,transparent)] shadow-[0_8px_24px_var(--shadow)]"
-            : "border-b border-transparent bg-transparent",
+            ? "border-b border-[var(--border-subtle)] bg-[var(--background-primary)]"
+            : "border-b border-transparent bg-[var(--background-primary)]",
         )}
       >
         <Container className="relative flex h-[var(--header-h)] items-center gap-3">
@@ -228,15 +236,28 @@ export function SiteHeader() {
 
           <nav
             aria-label={tNav("mainNavigation")}
-            className="hidden min-w-0 flex-1 items-center justify-center gap-0.5 xl:gap-1 lg:flex"
+            className="hidden min-w-0 flex-1 items-center justify-center gap-0.5 xl:flex xl:gap-1"
           >
-            {primaryNav.map((group) => {
-              const expanded = openMenu === group.id;
+            {primaryNav.map((item) => {
+              if (!isMegaMenuGroup(item)) {
+                return (
+                  <Link
+                    key={item.id}
+                    href={item.href}
+                    className="rounded-[var(--radius-md)] px-3 py-2 text-[length:var(--text-nav)] font-medium tracking-[-0.01em] text-[var(--text-secondary)] transition-colors hover:text-[var(--text)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--focus-ring)] xl:px-3.5"
+                    onClick={() => setOpenMenu(null)}
+                  >
+                    {tNav(navKey(item.labelKey))}
+                  </Link>
+                );
+              }
+
+              const expanded = openMenu === item.id;
               return (
-                <div key={group.id} className="relative">
+                <div key={item.id} className="relative">
                   <button
                     ref={(node) => {
-                      menuButtonRefs.current[group.id] = node;
+                      menuButtonRefs.current[item.id] = node;
                     }}
                     type="button"
                     className={cn(
@@ -245,11 +266,11 @@ export function SiteHeader() {
                     )}
                     aria-expanded={expanded}
                     aria-haspopup="true"
-                    aria-controls={`mega-${group.id}`}
-                    onClick={() => toggleMenu(group.id)}
-                    onKeyDown={(event) => onMenuKeyDown(event, group)}
+                    aria-controls={`mega-${item.id}`}
+                    onClick={() => toggleMenu(item.id)}
+                    onKeyDown={(event) => onMenuKeyDown(event, item)}
                   >
-                    {tNav(navKey(group.labelKey))}
+                    {tNav(navKey(item.labelKey))}
                   </button>
                 </div>
               );
@@ -257,15 +278,15 @@ export function SiteHeader() {
           </nav>
 
           {/* Mega panels anchored to header container so RTL/LTR centering stays stable */}
-          {primaryNav.map((group) =>
-            openMenu === group.id ? (
-              <div key={`panel-${group.id}`} className="contents">
-                {renderMegaPanel(group, true)}
+          {primaryNav.map((item) =>
+            isMegaMenuGroup(item) && openMenu === item.id ? (
+              <div key={`panel-${item.id}`} className="contents">
+                {renderMegaPanel(item, true)}
               </div>
             ) : null,
           )}
 
-          <div className="ms-auto hidden items-center gap-1 lg:flex">
+          <div className="ms-auto hidden items-center gap-1 xl:flex">
             <button
               type="button"
               className="btn-icon"
@@ -297,15 +318,15 @@ export function SiteHeader() {
             <LocaleSwitcher />
             <ThemeToggle />
             <ButtonLink
-              href="/nova"
+              href="/contact"
               variant="ghost"
               className="site-header-cta ms-1 text-[var(--text-secondary)] hover:text-[var(--text)]"
             >
-              {tNav("exploreNova")}
+              {tNav("contactCta")}
             </ButtonLink>
           </div>
 
-          <div className="ms-auto flex items-center gap-2 lg:hidden">
+          <div className="ms-auto flex items-center gap-2 xl:hidden">
             <button
               type="button"
               className="inline-flex h-10 min-w-10 items-center justify-center rounded-[var(--radius-md)] border border-[var(--border)]"
@@ -335,6 +356,7 @@ export function SiteHeader() {
               </svg>
             </button>
             <button
+              ref={mobileOpenRef}
               type="button"
               className="inline-flex h-10 min-w-10 items-center justify-center rounded-[var(--radius-md)] border border-[var(--border)]"
               aria-expanded={mobileOpen}
@@ -357,7 +379,7 @@ export function SiteHeader() {
 
         {mobileOpen ? (
           <div
-            className="fixed inset-0 z-50 lg:hidden"
+            className="fixed inset-0 z-50 xl:hidden"
             role="dialog"
             aria-modal="true"
             aria-label={tNav("mainNavigation")}
@@ -371,7 +393,7 @@ export function SiteHeader() {
             <div
               ref={mobilePanelRef}
               id={mobileSheetId}
-              className="absolute inset-0 flex flex-col bg-[var(--bg)]"
+              className="absolute inset-block-0 inset-inline-end-0 flex w-full max-w-[28rem] flex-col border-s border-[var(--border-strong)] bg-[var(--bg)] shadow-[0_0_48px_var(--shadow)]"
             >
               <div className="flex h-[var(--header-h)] items-center gap-3 border-b border-[var(--border)] px-4">
                 <AetherLogo className="me-auto min-w-0" showWordmark />
@@ -402,35 +424,48 @@ export function SiteHeader() {
                   <LocaleSwitcher />
                   <ThemeToggle />
                   <ButtonLink
-                    href="/nova"
+                    href="/contact"
                     variant="secondary"
                     className="min-h-10"
                     onClick={closeMobile}
                   >
-                    {tNav("exploreNova")}
+                    {tNav("contactCta")}
                   </ButtonLink>
                 </div>
 
                 <div className="space-y-2">
-                  {primaryNav.map((group) => {
-                    const expanded = mobileExpanded === group.id;
+                  {primaryNav.map((item: PrimaryNavItem) => {
+                    if (!isMegaMenuGroup(item)) {
+                      return (
+                        <Link
+                          key={item.id}
+                          href={item.href}
+                          className="block overflow-hidden rounded-[var(--radius-md)] border border-[var(--border)] bg-[var(--bg-elevated)] px-4 py-3.5 text-start text-[1.05rem] font-semibold text-[var(--text)]"
+                          onClick={closeMobile}
+                        >
+                          {tNav(navKey(item.labelKey))}
+                        </Link>
+                      );
+                    }
+
+                    const expanded = mobileExpanded === item.id;
                     return (
                       <div
-                        key={group.id}
+                        key={item.id}
                         className="overflow-hidden rounded-[var(--radius-md)] border border-[var(--border)] bg-[var(--bg-elevated)]"
                       >
                         <button
                           type="button"
                           className="flex w-full items-center justify-between gap-3 px-4 py-3.5 text-start text-[1.05rem] font-semibold text-[var(--text)]"
                           aria-expanded={expanded}
-                          aria-controls={`mobile-section-${group.id}`}
+                          aria-controls={`mobile-section-${item.id}`}
                           onClick={() =>
                             setMobileExpanded((current) =>
-                              current === group.id ? null : group.id,
+                              current === item.id ? null : item.id,
                             )
                           }
                         >
-                          <span>{tNav(navKey(group.labelKey))}</span>
+                          <span>{tNav(navKey(item.labelKey))}</span>
                           <svg
                             width="16"
                             height="16"
@@ -454,23 +489,23 @@ export function SiteHeader() {
 
                         {expanded ? (
                           <div
-                            id={`mobile-section-${group.id}`}
+                            id={`mobile-section-${item.id}`}
                             className="border-t border-[var(--border)] bg-[var(--bg)] px-3 pb-3 pt-2"
                           >
-                            {group.columns.map((column) => (
+                            {item.columns.map((column) => (
                               <div key={column.titleKey} className="mb-3 last:mb-0">
                                 <p className="mega-column-title mb-1 px-2">
                                   {tNav(columnKey(column.titleKey))}
                                 </p>
                                 <ul className="space-y-0.5">
-                                  {column.items.map((item) => (
-                                    <li key={`${column.titleKey}-${item.href}`}>
+                                  {column.items.map((link) => (
+                                    <li key={`${column.titleKey}-${link.href}`}>
                                       <Link
-                                        href={item.href}
+                                        href={link.href}
                                         className="block rounded-[var(--radius-md)] px-2 py-2.5 text-[length:var(--text-small)] font-semibold text-[var(--text)]"
                                         onClick={closeMobile}
                                       >
-                                        {tNav(navKey(item.labelKey))}
+                                        {tNav(navKey(link.labelKey))}
                                       </Link>
                                     </li>
                                   ))}
